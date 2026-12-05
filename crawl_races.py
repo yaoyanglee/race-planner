@@ -236,7 +236,10 @@ def _location(o, hint: str) -> tuple[str, str]:
                 country = hint
     if country.lower() == "korea":
         country = "South Korea"
-    return city.strip(" ,"), country.strip()
+    parts = [x.strip() for x in city.split(",") if x.strip() and x.strip().lower() != country.strip().lower()]
+    if len(parts) > 2:                 # a full street address: keep the last two place names
+        parts = [x for x in parts if not re.search(r"\d", x)][-2:] or parts[-2:]
+    return ", ".join(parts).strip(" ,"), country.strip()
 
 
 DIST_PATTERNS = [

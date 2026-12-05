@@ -1,31 +1,202 @@
 {
-  "_help": "Pages the 'Find new races' button crawls. Add any race calendar, listing or tracking page: the crawler reads schema.org Event data (JSON-LD), embedded page JSON and links to event pages, so most calendar sites work without code changes. 'country' is a hint used when a listing doesn't say where a race is. 'pages' follows ?page=2, 3... up to that many pages. Set 'enabled': false to skip one.",
-  "sources": [
-    {"name": "Ahotu: Singapore", "url": "https://www.ahotu.com/calendar/running/singapore", "country": "Singapore", "pages": 3},
-    {"name": "Ahotu: Malaysia", "url": "https://www.ahotu.com/calendar/running/malaysia", "country": "Malaysia", "pages": 4},
-    {"name": "Ahotu: Thailand", "url": "https://www.ahotu.com/calendar/running/thailand", "country": "Thailand", "pages": 3},
-    {"name": "Ahotu: Indonesia", "url": "https://www.ahotu.com/calendar/running/indonesia", "country": "Indonesia", "pages": 3},
-    {"name": "Ahotu: Vietnam", "url": "https://www.ahotu.com/calendar/running/vietnam", "country": "Vietnam", "pages": 3},
-    {"name": "Ahotu: Philippines", "url": "https://www.ahotu.com/calendar/running/philippines", "country": "Philippines", "pages": 3},
-    {"name": "Ahotu: Cambodia", "url": "https://www.ahotu.com/calendar/running/cambodia", "country": "Cambodia", "pages": 1},
-    {"name": "Ahotu: Japan", "url": "https://www.ahotu.com/calendar/running/japan", "country": "Japan", "pages": 5},
-    {"name": "Ahotu: South Korea", "url": "https://www.ahotu.com/calendar/running/south-korea", "country": "South Korea", "pages": 3},
-    {"name": "Ahotu: China", "url": "https://www.ahotu.com/calendar/running/china", "country": "China", "pages": 4},
-    {"name": "Ahotu: Taiwan", "url": "https://www.ahotu.com/calendar/running/taiwan", "country": "Taiwan", "pages": 2},
-    {"name": "Ahotu: Hong Kong", "url": "https://www.ahotu.com/calendar/running/hong-kong", "country": "Hong Kong", "pages": 2},
-    {"name": "Ahotu: Australia", "url": "https://www.ahotu.com/calendar/running/australia", "country": "Australia", "pages": 5},
-    {"name": "Ahotu: Marathons in Europe", "url": "https://www.ahotu.com/calendar/running/marathon/europe", "country": "", "pages": 5},
-    {"name": "Ahotu: Half marathons in Europe", "url": "https://www.ahotu.com/calendar/running/half-marathon/europe", "country": "", "pages": 3},
-    {"name": "Run Society: Singapore", "url": "https://runsociety.com/running-events-in-singapore", "country": "Singapore", "pages": 1},
-    {"name": "JustRunLah: Singapore", "url": "https://www.justrunlah.com/running-events-calendar-singapore/", "country": "Singapore", "pages": 2},
-    {"name": "JustRunLah: Malaysia", "url": "https://www.justrunlah.com/running-events-calendar-malaysia/", "country": "Malaysia", "pages": 2},
-    {"name": "Asia Run Calendar: Singapore", "url": "https://www.asiaruncalendar.com/events/singapore", "country": "Singapore", "pages": 2},
-    {"name": "Asia Run Calendar: Malaysia", "url": "https://www.asiaruncalendar.com/events/malaysia", "country": "Malaysia", "pages": 2},
-    {"name": "Miles Republic: Malaysia", "url": "https://fr.milesrepublic.com/en/running/malaisie", "country": "Malaysia", "pages": 1},
-    {"name": "TimeOutdoors: Malaysia", "url": "https://www.timeoutdoors.com/events/marathons/road-run/malaysia", "country": "Malaysia", "pages": 1},
-    {"name": "Race Roster: Singapore", "url": "https://raceroster.com/search?q=singapore&t=upcoming", "country": "Singapore", "pages": 1},
-    {"name": "World's Marathons: Asia", "url": "https://worldsmarathons.com/s/running/asia", "country": "", "pages": 2},
-    {"name": "World's Marathons: Europe", "url": "https://worldsmarathons.com/s/marathon/europe", "country": "", "pages": 2},
-    {"name": "World's Marathons: Oceania", "url": "https://worldsmarathons.com/s/running/oceania", "country": "", "pages": 1}
-  ]
+ "_help": "Pages the 'Find new races' button crawls. Add any race calendar, listing or tracking page: the crawler reads schema.org Event data (JSON-LD), embedded page JSON and links to event pages, so most calendar sites work without code changes. 'country' is a hint used when a listing doesn't say where a race is. 'pages' follows ?page=2, 3... up to that many pages. Set 'enabled': false to skip one.",
+ "sources": [
+  {
+   "name": "Ahotu: Singapore",
+   "url": "https://www.ahotu.com/calendar/running/singapore",
+   "country": "Singapore",
+   "pages": 3,
+   "enabled": false,
+   "note": "Disabled: site refuses automated requests (HTTP 403)."
+  },
+  {
+   "name": "Ahotu: Malaysia",
+   "url": "https://www.ahotu.com/calendar/running/malaysia",
+   "country": "Malaysia",
+   "pages": 4,
+   "enabled": false,
+   "note": "Disabled: site refuses automated requests (HTTP 403)."
+  },
+  {
+   "name": "Ahotu: Thailand",
+   "url": "https://www.ahotu.com/calendar/running/thailand",
+   "country": "Thailand",
+   "pages": 3,
+   "enabled": false,
+   "note": "Disabled: site refuses automated requests (HTTP 403)."
+  },
+  {
+   "name": "Ahotu: Indonesia",
+   "url": "https://www.ahotu.com/calendar/running/indonesia",
+   "country": "Indonesia",
+   "pages": 3,
+   "enabled": false,
+   "note": "Disabled: site refuses automated requests (HTTP 403)."
+  },
+  {
+   "name": "Ahotu: Vietnam",
+   "url": "https://www.ahotu.com/calendar/running/vietnam",
+   "country": "Vietnam",
+   "pages": 3,
+   "enabled": false,
+   "note": "Disabled: site refuses automated requests (HTTP 403)."
+  },
+  {
+   "name": "Ahotu: Philippines",
+   "url": "https://www.ahotu.com/calendar/running/philippines",
+   "country": "Philippines",
+   "pages": 3,
+   "enabled": false,
+   "note": "Disabled: site refuses automated requests (HTTP 403)."
+  },
+  {
+   "name": "Ahotu: Cambodia",
+   "url": "https://www.ahotu.com/calendar/running/cambodia",
+   "country": "Cambodia",
+   "pages": 1,
+   "enabled": false,
+   "note": "Disabled: site refuses automated requests (HTTP 403)."
+  },
+  {
+   "name": "Ahotu: Japan",
+   "url": "https://www.ahotu.com/calendar/running/japan",
+   "country": "Japan",
+   "pages": 5,
+   "enabled": false,
+   "note": "Disabled: site refuses automated requests (HTTP 403)."
+  },
+  {
+   "name": "Ahotu: South Korea",
+   "url": "https://www.ahotu.com/calendar/running/south-korea",
+   "country": "South Korea",
+   "pages": 3,
+   "enabled": false,
+   "note": "Disabled: site refuses automated requests (HTTP 403)."
+  },
+  {
+   "name": "Ahotu: China",
+   "url": "https://www.ahotu.com/calendar/running/china",
+   "country": "China",
+   "pages": 4,
+   "enabled": false,
+   "note": "Disabled: site refuses automated requests (HTTP 403)."
+  },
+  {
+   "name": "Ahotu: Taiwan",
+   "url": "https://www.ahotu.com/calendar/running/taiwan",
+   "country": "Taiwan",
+   "pages": 2,
+   "enabled": false,
+   "note": "Disabled: site refuses automated requests (HTTP 403)."
+  },
+  {
+   "name": "Ahotu: Hong Kong",
+   "url": "https://www.ahotu.com/calendar/running/hong-kong",
+   "country": "Hong Kong",
+   "pages": 2,
+   "enabled": false,
+   "note": "Disabled: site refuses automated requests (HTTP 403)."
+  },
+  {
+   "name": "Ahotu: Australia",
+   "url": "https://www.ahotu.com/calendar/running/australia",
+   "country": "Australia",
+   "pages": 5,
+   "enabled": false,
+   "note": "Disabled: site refuses automated requests (HTTP 403)."
+  },
+  {
+   "name": "Ahotu: Marathons in Europe",
+   "url": "https://www.ahotu.com/calendar/running/marathon/europe",
+   "country": "",
+   "pages": 5,
+   "enabled": false,
+   "note": "Disabled: site refuses automated requests (HTTP 403)."
+  },
+  {
+   "name": "Ahotu: Half marathons in Europe",
+   "url": "https://www.ahotu.com/calendar/running/half-marathon/europe",
+   "country": "",
+   "pages": 3,
+   "enabled": false,
+   "note": "Disabled: site refuses automated requests (HTTP 403)."
+  },
+  {
+   "name": "Run Society: Singapore",
+   "url": "https://runsociety.com/running-events-in-singapore",
+   "country": "Singapore",
+   "pages": 6
+  },
+  {
+   "name": "JustRunLah: Singapore",
+   "url": "https://www.justrunlah.com/running-events-calendar-malaysia/?country=singapore",
+   "country": "Singapore",
+   "pages": 2,
+   "enabled": false,
+   "note": "Old URL returned 404; find the current Singapore calendar URL and re-enable."
+  },
+  {
+   "name": "JustRunLah: Malaysia",
+   "url": "https://www.justrunlah.com/running-events-calendar-malaysia/",
+   "country": "Malaysia",
+   "pages": 6
+  },
+  {
+   "name": "Asia Run Calendar: Singapore",
+   "url": "https://www.asiaruncalendar.com/events/singapore",
+   "country": "Singapore",
+   "pages": 6
+  },
+  {
+   "name": "Asia Run Calendar: Malaysia",
+   "url": "https://www.asiaruncalendar.com/events/malaysia",
+   "country": "Malaysia",
+   "pages": 6
+  },
+  {
+   "name": "Miles Republic: Malaysia",
+   "url": "https://fr.milesrepublic.com/en/running/malaisie",
+   "country": "Malaysia",
+   "pages": 1,
+   "note": "Rate-limited (429) on first run; kept enabled."
+  },
+  {
+   "name": "TimeOutdoors: Malaysia",
+   "url": "https://www.timeoutdoors.com/events/marathons/road-run/malaysia",
+   "country": "Malaysia",
+   "pages": 1,
+   "enabled": false,
+   "note": "Disabled: site refuses automated requests (HTTP 403)."
+  },
+  {
+   "name": "Race Roster: Singapore",
+   "url": "https://raceroster.com/search?q=singapore&t=upcoming",
+   "country": "Singapore",
+   "pages": 1
+  },
+  {
+   "name": "World's Marathons: Asia",
+   "url": "https://worldsmarathons.com/s/running/asia",
+   "country": "",
+   "pages": 2,
+   "enabled": false,
+   "note": "Disabled: site refuses automated requests (HTTP 403)."
+  },
+  {
+   "name": "World's Marathons: Europe",
+   "url": "https://worldsmarathons.com/s/marathon/europe",
+   "country": "",
+   "pages": 2,
+   "enabled": false,
+   "note": "Disabled: site refuses automated requests (HTTP 403)."
+  },
+  {
+   "name": "World's Marathons: Oceania",
+   "url": "https://worldsmarathons.com/s/running/oceania",
+   "country": "",
+   "pages": 1,
+   "enabled": false,
+   "note": "Disabled: site refuses automated requests (HTTP 403)."
+  }
+ ]
 }
