@@ -1,0 +1,42 @@
+# Crawls race calendars every morning (Singapore time) and publishes the race planner to GitHub Pages.
+# Your Garmin data is NOT published: the site build copies only the race files.
+name: Crawl races and publish site
+on:
+  schedule:
+    - cron: "0 21 * * *"        # 05:00 SGT daily
+  workflow_dispatch: {}          # "Run workflow" button for an on-demand crawl
+  push:
+    branches: [main]
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency: { group: site, cancel-in-progress: false }
+jobs:
+  crawl-and-deploy:
+    runs-on: ubuntu-latest
+    environment: { name: github-pages, url: "${{ steps.deploy.outputs.page_url }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - name: Crawl race calendars
+        if: github.event_name != 'push'
+        run: uv run crawl_races.py
+        continue-on-error: true
+      - name: Save crawl results
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "race-crawler"; git config user.email "actions@users.noreply.github.com"
+          git add data/races_found.js data/crawl_report.json 2>/dev/null || true
+          git diff --cached --quiet || (git commit -m "Daily race crawl" && git push)
+      - name: Build site (race planner only)
+        run: |
+          mkdir -p _site/data _site/assets
+          cp index.html _site/; cp assets/*.js assets/*.css _site/assets/
+          cp data/races.js data/travel.js _site/data/
+          [ -f data/races_found.js ] && cp data/races_found.js _site/data/ || true
+          echo "window.CRAWL_RUN_URL = 'https://github.com/${{ github.repository }}/actions/workflows/site.yml';" > _site/data/site_config.js
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+      - id: deploy
+        uses: actions/deploy-pages@v4

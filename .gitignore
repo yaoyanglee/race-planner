@@ -1,0 +1,8 @@
+.env
+.venv/
+__pycache__/
+data/garmin_data.js
+data/raw/
+data/fit/
+data/details/
+data/server.log

@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Run Dashboard</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/chart.umd.js"></script>
+  <script src="data/garmin_data.js"></script>
+  <script src="data/races.js"></script>
+  <script src="data/travel.js"></script>
+  <script src="data/races_found.js" onerror="window.FOUND_RACES=null"></script>
+  <script src="data/site_config.js" onerror="0"></script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="brand">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg>
+      Run Dashboard
+    </div>
+    <button class="theme-btn crawl-btn" id="crawlBtn" title="Search race calendars and listing sites for new races">Find new races</button>
+    <button class="theme-btn" id="themeBtn" title="Toggle light/dark">Theme</button>
+    <nav class="tabs" role="tablist">
+      <button role="tab" data-tab="garmin" aria-selected="true">My Garmin</button>
+      <button role="tab" data-tab="log">Training log <span class="count" id="logCount"></span></button>
+      <button role="tab" data-tab="roadmap">Race roadmap</button>
+      <button role="tab" data-tab="sg">Singapore races <span class="count" id="sgCount"></span></button>
+      <button role="tab" data-tab="overseas">Overseas races <span class="count" id="osCount"></span></button>
+      <button role="tab" data-tab="planner">Trip planner</button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <!-- ============ GARMIN ============ -->
+  <section class="tab active" id="tab-garmin">
+    <div id="garminBanner"></div>
+    <div class="toolbar">
+      <div class="seg" id="rangeSeg">
+        <button data-days="30">30D</button>
+        <button data-days="90" class="on">90D</button>
+        <button data-days="180">6M</button>
+        <button data-days="365">1Y</button>
+        <button data-days="0">All</button>
+      </div>
+      <div class="seg" id="typeSeg">
+        <button data-type="running" class="on">Running</button>
+        <button data-type="cycling">Cycling</button>
+        <button data-type="all">All activities</button>
+      </div>
+      <span class="spacer"></span>
+      <span class="meta" id="syncMeta"></span>
+    </div>
+
+    <div class="kpis" id="kpis"></div>
+
+    <div class="grid">
+      <div class="card wide">
+        <h3>Weekly distance</h3>
+        <p class="hint">Kilometres per week (Mon to Sun)</p>
+        <div class="chart-box"><canvas id="chWeekly"></canvas></div>
+      </div>
+      <div class="card">
+        <h3>Average pace per run</h3>
+        <p class="hint">Minutes per km; lower is faster. Line is the 5-run average.</p>
+        <div class="chart-box"><canvas id="chPace"></canvas></div>
+      </div>
+      <div class="card">
+        <h3>Resting heart rate</h3>
+        <p class="hint">Beats per minute, daily. Line is the 7-day average.</p>
+        <div class="chart-box"><canvas id="chRhr"></canvas></div>
+      </div>
+      <div class="card">
+        <h3>Sleep</h3>
+        <p class="hint">Hours per night</p>
+        <div class="chart-box"><canvas id="chSleep"></canvas></div>
+      </div>
+      <div class="card">
+        <h3>Overnight HRV</h3>
+        <p class="hint">Milliseconds, nightly average</p>
+        <div class="chart-box"><canvas id="chHrv"></canvas></div>
+      </div>
+      <div class="card wide">
+        <h3>Race forecast</h3>
+        <p class="hint">Predicted finish times from your own runs over a rolling 3-month window (Garmin VO2 max not used). Every race card also shows your forecast for race day.</p>
+        <div id="forecastCard"></div>
+      </div>
+      <div class="card">
+        <h3>Best efforts</h3>
+        <p class="hint">Fastest time over each distance within any run</p>
+        <div class="table-scroll"><table id="bestTable"></table></div>
+      </div>
+      <div class="card">
+        <h3>Next races on your list</h3>
+        <p class="hint">Star a race in the race tabs to add it here</p>
+        <div id="myRaces"></div>
+      </div>
+      <div class="card wide">
+        <h3>Recent activities</h3>
+        <p class="hint">Click an activity to see its laps, sessions and sets. The Training log tab has every activity.</p>
+        <div class="table-scroll"><table id="actTable"></table></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TRAINING LOG ============ -->
+  <section class="tab" id="tab-log">
+    <div class="toolbar">
+      <input type="search" id="logSearch" placeholder="Search activities or workouts">
+      <select id="logType"></select>
+      <select id="logYear"></select>
+      <div class="seg" id="logKind">
+        <button data-k="" class="on">All</button>
+        <button data-k="structured">Workouts &amp; intervals</button>
+        <button data-k="multi">Multisport</button>
+        <button data-k="strength">Strength</button>
+      </div>
+      <span class="spacer"></span>
+      <span class="meta" id="logSummary"></span>
+    </div>
+    <div class="card">
+      <div class="table-scroll"><table id="logTable"></table></div>
+      <div class="pager" id="logPager"></div>
+    </div>
+    <p class="legend-note">Click any activity to open its laps, workout steps, multisport sessions, strength sets and heart-rate/pace charts.</p>
+  </section>
+
+
+  <!-- ============ ROADMAP ============ -->
+  <section class="tab" id="tab-roadmap">
+    <div class="card rm-hero">
+      <div class="rm-hero-top">
+        <div><h2>Race &amp; travel roadmap</h2><p class="hint">Every race in the next 12 months, with tentative dates, flight times, leave needed and Singapore public holiday alignment.</p></div>
+        <button class="btn btn-dark" id="addRaceBtn">+ Add marathon</button>
+      </div>
+      <div class="rm-stats" id="rmStats"></div>
+    </div>
+    <div class="card rm-controls">
+      <div class="toolbar">
+        <div class="seg" id="rmViews">
+          <button data-v="roadmap">12-month roadmap</button>
+          <button data-v="explorer">Race explorer</button>
+          <button data-v="holidays">SG holidays</button>
+          <button data-v="table">Spreadsheet table</button>
+        </div>
+        <span class="spacer"></span>
+        <span><button class="theme-btn" id="rmExpand">Expand all</button> <button class="theme-btn" id="rmCollapse">Collapse all</button></span>
+        <span class="meta" id="rmShowing"></span>
+        <a href="#" id="rmReset" class="meta">Reset filters</a>
+      </div>
+      <div class="rm-filters">
+        <input type="search" id="rmSearch" placeholder="Search race, city, country">
+        <select id="rmDist"><option value="">All distances</option><option value="hf">Half or full</option><option value="half">21.1K half</option><option value="full">42.2K full</option><option value="both">Both half and full</option><option value="other">Other distances only</option></select>
+        <select id="rmRegion"><option value="">All regions</option><option>Singapore</option><option>Malaysia</option><option>Southeast Asia</option><option>Australia</option><option>Japan</option><option>Korea</option><option>China</option><option>Taiwan &amp; Hong Kong</option><option>Europe</option><option>Rest of world</option></select>
+        <select id="rmFlight"><option value="">All flight times</option><option value="local">Local (no flight)</option><option value="short">Up to 2h</option><option value="medium">2 to 5h</option><option value="long">Over 5h (long-haul)</option></select>
+        <select id="rmLeave"><option value="">All leave needed</option><option value="0">No leave</option><option value="1-2">1 to 2 days</option><option value="3-4">3 to 4 days</option><option value="5">5+ days</option></select>
+        <select id="rmBudget"><option value="">All trip budgets</option><option value="lt500">Under S$500</option><option value="500">S$500 to 1,500</option><option value="1500">S$1,500 to 3,000</option><option value="3000">Over S$3,000</option></select>
+        <select id="rmEntry"><option value="">All entry types</option><option value="open">Open registration</option><option value="ballot">Ballot / lottery</option><option value="qualifier">Qualifying time</option><option value="closed">Closed / sold out</option></select>
+        <select id="rmPh"><option value="">All SG holiday alignments</option><option value="aligned">Near an SG public holiday</option><option value="not">Not near a holiday</option></select>
+        <select id="rmStatus"><option value="">All statuses</option><option value="confirmed">Confirmed</option><option value="tentative">Tentative</option><option value="starred">Starred</option><option value="planned">Has an SG Plan</option><option value="new">New finds</option><option value="custom">Added by me</option></select>
+        <label class="check"><input type="checkbox" id="rmMajors"> 🏆 Majors</label>
+        <label class="check"><input type="checkbox" id="rmEmc"> <span class="chip emc">EMC</span> Classics</label>
+      </div>
+    </div>
+    <div id="rmBody"></div>
+  </section>
+
+  <!-- ============ SINGAPORE ============ -->
+  <section class="tab" id="tab-sg">
+    <div class="toolbar">
+      <input type="search" id="sgSearch" placeholder="Search races or venues">
+      <select id="sgDist">
+        <option value="">Any distance</option>
+        <option value="5k">5K or shorter</option>
+        <option value="10k">10K</option>
+        <option value="half">Half marathon</option>
+        <option value="full">Marathon</option>
+        <option value="ultra">Ultra</option>
+      </select>
+      <select id="sgCat">
+        <option value="">All types</option>
+        <option value="road">Road</option>
+        <option value="trail">Trail</option>
+        <option value="ultra">Ultra</option>
+        <option value="fun">Fun / charity</option>
+        <option value="multisport">Tri / duathlon</option>
+      </select>
+<select id="sgEntry">
+        <option value="">Any entry type</option>
+        <option value="open">Open registration</option>
+        <option value="ballot">Ballot / lottery</option>
+        <option value="qualifier">Qualifying time</option>
+      </select>
+      <div class="seg" id="sgStatus">
+        <button data-s="" class="on">All</button>
+        <button data-s="confirmed">Confirmed</button>
+        <button data-s="new">New finds</button>
+        <button data-s="starred">Starred</button>
+      </div>
+    </div>
+    <div id="sgList"></div>
+    <p class="legend-note">"Date TBC" races haven't announced 2027 dates yet; they're placed in the month they usually run. Researched 4 Dec 2026, always check the organiser's page before booking. Forecasts assume cool weather; Singapore heat usually adds 3 to 8%.</p>
+  </section>
+
+  <!-- ============ OVERSEAS ============ -->
+  <section class="tab" id="tab-overseas">
+    <div class="toolbar">
+      <input type="search" id="osSearch" placeholder="Search races, cities or countries">
+      <select id="osRegion">
+        <option value="">All regions</option>
+        <option>Malaysia</option>
+        <option>Southeast Asia</option>
+        <option>Australia</option>
+        <option>Japan</option>
+        <option>Korea</option>
+        <option>China</option>
+        <option>Taiwan &amp; Hong Kong</option>
+        <option>Europe</option>
+        <option>Rest of world</option>
+        <option value="major">World Marathon Majors</option>
+      </select>
+      <select id="osCat">
+        <option value="">Road &amp; trail</option>
+        <option value="road">Road only</option>
+        <option value="trail">Trail &amp; ultra</option>
+      </select>
+      <select id="osDist">
+        <option value="">Any distance</option>
+        <option value="10k">10K</option>
+        <option value="half">Half marathon</option>
+        <option value="full">Marathon</option>
+      </select>
+<select id="osEntry">
+        <option value="">Any entry type</option>
+        <option value="open">Open registration</option>
+        <option value="ballot">Ballot / lottery</option>
+        <option value="qualifier">Qualifying time</option>
+      </select>
+      <div class="seg" id="osStatus">
+        <button data-s="" class="on">All</button>
+        <button data-s="confirmed">Confirmed</button>
+        <button data-s="new">New finds</button>
+        <button data-s="starred">Starred</button>
+      </div>
+    </div>
+    <div id="osList"></div>
+    <p class="legend-note">Weighted to Malaysia, Southeast Asia, Australia, Japan, Korea and China, plus the World Marathon Majors. Japanese and Majors races often use ballots that close months ahead. Where no official site was found, Details opens a web search. Researched 4 Dec 2026. Forecasts use your Garmin training (see My Garmin) projected to race day.</p>
+  </section>
+
+  <!-- ============ TRIP PLANNER ============ -->
+  <section class="tab" id="tab-planner">
+    <div class="toolbar">
+      <label class="field">Year <select id="planYear"></select></label>
+      <label class="field">Race budget (S$) <input type="number" id="planBudget" min="0" step="100"></label>
+      <label class="field">Annual leave (days) <input type="number" id="planLeave" min="0" step="1"></label>
+      <span class="spacer"></span>
+      <button class="theme-btn" id="planReset" title="Undo your cost edits">Reset cost edits</button>
+    </div>
+    <div class="kpis" id="planKpis"></div>
+    <div class="grid">
+      <div class="card wide">
+        <h3>Your planned races</h3>
+        <p class="hint">Starred races for the year. Trips arrive 1 day early for short flights, 2 for 5 to 10 hours, 3 for long haul (time to adjust), and fly home after the race. Flight, hotel and entry are estimates in SGD: type over them to use your real prices.</p>
+        <div class="table-scroll"><table id="planTable"></table></div>
+      </div>
+      <div class="card">
+        <h3>Leave maximiser: Singapore public holidays</h3>
+        <p class="hint">Where a few days of leave turn a public holiday into a long break, and the races that give the most days off per leave day.</p>
+        <div id="planHolidays"></div>
+      </div>
+      <div class="card">
+        <h3>Races that need the least leave</h3>
+        <p class="hint">Upcoming overseas races sorted by leave days, then estimated trip cost. Star one to add it to your plan.</p>
+        <div class="toolbar" style="margin-bottom:8px"><select id="planRegion"><option value="">All regions</option><option>Malaysia</option><option>Southeast Asia</option><option>Australia</option><option>Japan</option><option>Korea</option><option>China</option><option>Taiwan &amp; Hong Kong</option><option>Europe</option><option value="major">World Marathon Majors</option></select></div>
+        <div class="table-scroll"><table id="planValue"></table></div>
+      </div>
+    </div>
+    <p class="legend-note">Public holidays from the Ministry of Manpower's 2027 list (Labour Day and Christmas 2027 fall on Saturdays, with no weekday off in lieu by law). Flight times are typical from Changi, with connections where there is no direct flight. Fares, hotels and daily spend are rough mid-range estimates; edit the defaults in <code>data/travel.js</code>.</p>
+  </section>
+</main>
+
+<div class="drawer" id="drawer" hidden><div class="drawer-panel" role="dialog" aria-modal="true" id="drawerBody"></div></div>
+<script src="assets/app.js"></script>
+</body>
+</html>
