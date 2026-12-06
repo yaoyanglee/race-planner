@@ -1,6 +1,6 @@
 // Written by crawl_races.py. Safe to delete; re-run the crawl to rebuild.
 window.FOUND_RACES = {
- "crawled": "2026-12-05T08:03:40",
+ "crawled": "2026-12-06T01:59:31",
  "sources": [
   {
    "name": "Run Society: Singapore",
@@ -47,129 +47,10 @@ window.FOUND_RACES = {
  ],
  "skipped": {
   "outside regions": 0,
-  "past or too far": 27,
+  "past or too far": 34,
   "already listed": 13
  },
  "races": [
-  {
-   "date": "2026-12-05",
-   "name": "KitaRunWithIt Kepong Fun Run 2026",
-   "city": "Kepong, Selangor",
-   "country": "Malaysia",
-   "region": "Malaysia",
-   "distances": [],
-   "url": "https://www.asiaruncalendar.com/events/malaysia/kitarunwithit-kepong-fun-run-2026",
-   "status": "confirmed",
-   "category": "fun",
-   "found": true,
-   "sources": [
-    "Asia Run Calendar: Malaysia"
-   ]
-  },
-  {
-   "date": "2026-12-05",
-   "name": "Cendol Funwalk 2.0 Puncak Alam 2026",
-   "city": "Puncak Alam, Selangor",
-   "country": "Malaysia",
-   "region": "Malaysia",
-   "distances": [],
-   "url": "https://www.asiaruncalendar.com/events/malaysia/cendol-funwalk-20-puncak-alam-2026",
-   "status": "confirmed",
-   "category": "fun",
-   "found": true,
-   "sources": [
-    "Asia Run Calendar: Malaysia"
-   ]
-  },
-  {
-   "date": "2026-12-05",
-   "name": "Impian Run For Charity 2026 - Safari Night Run",
-   "city": "Taman Impian Emas, Johor",
-   "country": "Malaysia",
-   "region": "Malaysia",
-   "distances": [
-    "5K"
-   ],
-   "url": "https://www.asiaruncalendar.com/events/malaysia/impian-run-for-charity-2026-safari-night-run",
-   "status": "confirmed",
-   "category": "fun",
-   "found": true,
-   "sources": [
-    "Asia Run Calendar: Malaysia"
-   ]
-  },
-  {
-   "date": "2026-12-05",
-   "name": "Larian Amal Sunway–Rapid KL Silver Jubilee Charity Run 2026",
-   "city": "Subang Jaya, Selangor",
-   "country": "Malaysia",
-   "region": "Malaysia",
-   "distances": [
-    "5K"
-   ],
-   "url": "https://www.asiaruncalendar.com/events/malaysia/larian-amal-sunwayrapid-kl-silver-jubilee-charity-run-2026",
-   "status": "confirmed",
-   "category": "fun",
-   "found": true,
-   "sources": [
-    "Asia Run Calendar: Malaysia"
-   ]
-  },
-  {
-   "date": "2026-12-05",
-   "name": "Larian Keluarga Malaysia 5K Night Run Shah Alam 2026",
-   "city": "UiTM Shah Alam, Selangor",
-   "country": "Malaysia",
-   "region": "Malaysia",
-   "distances": [
-    "5K"
-   ],
-   "url": "https://www.asiaruncalendar.com/events/malaysia/larian-keluarga-malaysia-5k-night-run-shah-alam-2026",
-   "status": "confirmed",
-   "category": "fun",
-   "found": true,
-   "sources": [
-    "Asia Run Calendar: Malaysia"
-   ]
-  },
-  {
-   "date": "2026-12-05",
-   "name": "Solara International Run Gamuda Cove 2026",
-   "city": "Bandar Gamuda Cove, Selangor",
-   "country": "Malaysia",
-   "region": "Malaysia",
-   "distances": [
-    "5K",
-    "10K",
-    "21.1K"
-   ],
-   "url": "https://www.asiaruncalendar.com/events/malaysia/solara-international-run-gamuda-cove-2026",
-   "status": "confirmed",
-   "category": "road",
-   "found": true,
-   "sources": [
-    "Asia Run Calendar: Malaysia"
-   ]
-  },
-  {
-   "date": "2026-12-05",
-   "name": "ikhlas.com Half Marathon 2026",
-   "city": "Shah Alam, Selangor",
-   "country": "Malaysia",
-   "region": "Malaysia",
-   "distances": [
-    "5K",
-    "10K",
-    "21.1K"
-   ],
-   "url": "https://www.asiaruncalendar.com/events/malaysia/ikhlascom-half-marathon-2026",
-   "status": "confirmed",
-   "category": "road",
-   "found": true,
-   "sources": [
-    "Asia Run Calendar: Malaysia"
-   ]
-  },
   {
    "date": "2027-01-23",
    "name": "REDLINE Fitness Games Singapore 2027",
