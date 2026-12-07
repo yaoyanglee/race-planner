@@ -1,12 +1,12 @@
 // Written by crawl_races.py. Safe to delete; re-run the crawl to rebuild.
 window.FOUND_RACES = {
- "crawled": "2026-12-06T01:59:31",
+ "crawled": "2026-12-07T02:11:37",
  "sources": [
   {
    "name": "Run Society: Singapore",
    "url": "https://runsociety.com/running-events-in-singapore",
    "pages": 2,
-   "events": 4,
+   "events": 3,
    "error": null
   },
   {
@@ -47,10 +47,166 @@ window.FOUND_RACES = {
  ],
  "skipped": {
   "outside regions": 0,
-  "past or too far": 34,
-  "already listed": 13
+  "past or too far": 23,
+  "already listed": 14
  },
  "races": [
+  {
+   "date": "2026-12-11",
+   "name": "Langkawi International Half Marathon 2026",
+   "city": "Langkawi, Kedah",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [
+    "21.1K"
+   ],
+   "url": "https://www.asiaruncalendar.com/events/malaysia/langkawi-international-half-marathon-2026",
+   "status": "confirmed",
+   "category": "road",
+   "found": true,
+   "sources": [
+    "Asia Run Calendar: Malaysia"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "name": "Bukit Payong Run Festival 2026",
+   "city": "Marang, Terengganu",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [
+    "5K",
+    "10K"
+   ],
+   "url": "https://www.asiaruncalendar.com/events/malaysia/bukit-payong-run-festival-2026",
+   "status": "confirmed",
+   "category": "road",
+   "found": true,
+   "sources": [
+    "Asia Run Calendar: Malaysia"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "end": "2026-12-12",
+   "name": "Nakawan Ultra 3.0 2026",
+   "city": "Bukit Ayer, Perlis",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [
+    "10K",
+    "30K",
+    "Ultra"
+   ],
+   "url": "https://www.asiaruncalendar.com/events/malaysia/nakawan-ultra-30-2026",
+   "status": "confirmed",
+   "category": "ultra",
+   "found": true,
+   "sources": [
+    "Asia Run Calendar: Malaysia"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "name": "Kellie's Castle 7KM Heritage Run Perak 2026",
+   "city": "Batu Gajah, Perak",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [],
+   "url": "https://www.asiaruncalendar.com/events/malaysia/kellies-castle-7km-heritage-run-perak-2026",
+   "status": "confirmed",
+   "category": "road",
+   "found": true,
+   "sources": [
+    "Asia Run Calendar: Malaysia"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "name": "Larian Kelestarian Alam Negeri Sembilan 2026",
+   "city": "Negeri Sembilan, Malaysia (start point to be confirmed)",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [
+    "5K",
+    "10K"
+   ],
+   "url": "https://www.asiaruncalendar.com/events/malaysia/larian-kelestarian-alam-negeri-sembilan-2026",
+   "status": "confirmed",
+   "category": "road",
+   "found": true,
+   "sources": [
+    "Asia Run Calendar: Malaysia"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "name": "Power Up Night Run Kulim 2026",
+   "city": "Kulim Hi-Tech Park, Kedah",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [
+    "5K"
+   ],
+   "url": "https://www.asiaruncalendar.com/events/malaysia/power-up-night-run-kulim-2026",
+   "status": "confirmed",
+   "category": "fun",
+   "found": true,
+   "sources": [
+    "Asia Run Calendar: Malaysia"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "name": "12.12 Neon Fun Run Simpang Ampat 2026",
+   "city": "Simpang Ampat, Penang",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [],
+   "url": "https://www.asiaruncalendar.com/events/malaysia/penang/1212-neon-fun-run-simpang-ampat-2026",
+   "status": "confirmed",
+   "category": "fun",
+   "found": true,
+   "sources": [
+    "Asia Run Calendar: Malaysia"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "name": "KOSAJ Neon Run Johor Bahru 2026",
+   "city": "Johor Bahru, Johor",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [
+    "5K"
+   ],
+   "url": "https://www.asiaruncalendar.com/events/malaysia/kosaj-neon-run-johor-bahru-2026",
+   "status": "confirmed",
+   "category": "road",
+   "found": true,
+   "sources": [
+    "Asia Run Calendar: Malaysia"
+   ]
+  },
+  {
+   "date": "2026-12-12",
+   "name": "Sabah Half Marathon Powered by JomRun®",
+   "city": "Kota Kinabalu, Sabah",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [
+    "5K",
+    "10K",
+    "21.1K"
+   ],
+   "url": "https://www.asiaruncalendar.com/events/malaysia/sabah-half-marathon-powered-by-jomrun",
+   "status": "confirmed",
+   "category": "road",
+   "found": true,
+   "sources": [
+    "Asia Run Calendar: Malaysia"
+   ]
+  },
   {
    "date": "2027-01-23",
    "name": "REDLINE Fitness Games Singapore 2027",
