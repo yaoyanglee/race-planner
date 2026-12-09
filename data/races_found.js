@@ -1,6 +1,6 @@
 // Written by crawl_races.py. Safe to delete; re-run the crawl to rebuild.
 window.FOUND_RACES = {
- "crawled": "2026-12-08T06:58:11",
+ "crawled": "2026-12-09T05:14:22",
  "sources": [
   {
    "name": "Run Society: Singapore",
@@ -47,7 +47,7 @@ window.FOUND_RACES = {
  ],
  "skipped": {
   "outside regions": 0,
-  "past or too far": 23,
+  "past or too far": 22,
   "already listed": 14
  },
  "races": [
@@ -205,6 +205,24 @@ window.FOUND_RACES = {
    "found": true,
    "sources": [
     "Asia Run Calendar: Malaysia"
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "name": "2XU Compression Run Malaysia 2026",
+   "city": "Cyberjaya",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [
+    "10K",
+    "21.1K"
+   ],
+   "url": "https://www.justrunlah.com/race/2xu-compression-run-malaysia-2026/",
+   "status": "confirmed",
+   "category": "road",
+   "found": true,
+   "sources": [
+    "JustRunLah: Malaysia"
    ]
   },
   {
