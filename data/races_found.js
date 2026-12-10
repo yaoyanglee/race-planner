@@ -1,6 +1,6 @@
 // Written by crawl_races.py. Safe to delete; re-run the crawl to rebuild.
 window.FOUND_RACES = {
- "crawled": "2026-12-09T05:14:22",
+ "crawled": "2026-12-10T09:08:51",
  "sources": [
   {
    "name": "Run Society: Singapore",
