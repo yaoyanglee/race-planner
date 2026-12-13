@@ -1,6 +1,6 @@
 // Written by crawl_races.py. Safe to delete; re-run the crawl to rebuild.
 window.FOUND_RACES = {
- "crawled": "2026-12-12T10:51:14",
+ "crawled": "2026-12-13T08:58:22",
  "sources": [
   {
    "name": "Run Society: Singapore",
@@ -47,78 +47,10 @@ window.FOUND_RACES = {
  ],
  "skipped": {
   "outside regions": 0,
-  "past or too far": 27,
-  "already listed": 14
+  "past or too far": 32,
+  "already listed": 13
  },
  "races": [
-  {
-   "date": "2026-12-12",
-   "name": "Power Up Night Run Kulim 2026",
-   "city": "Kulim Hi-Tech Park, Kedah",
-   "country": "Malaysia",
-   "region": "Malaysia",
-   "distances": [
-    "5K"
-   ],
-   "url": "https://www.asiaruncalendar.com/events/malaysia/power-up-night-run-kulim-2026",
-   "status": "confirmed",
-   "category": "fun",
-   "found": true,
-   "sources": [
-    "Asia Run Calendar: Malaysia"
-   ]
-  },
-  {
-   "date": "2026-12-12",
-   "name": "12.12 Neon Fun Run Simpang Ampat 2026",
-   "city": "Simpang Ampat, Penang",
-   "country": "Malaysia",
-   "region": "Malaysia",
-   "distances": [],
-   "url": "https://www.asiaruncalendar.com/events/malaysia/penang/1212-neon-fun-run-simpang-ampat-2026",
-   "status": "confirmed",
-   "category": "fun",
-   "found": true,
-   "sources": [
-    "Asia Run Calendar: Malaysia"
-   ]
-  },
-  {
-   "date": "2026-12-12",
-   "name": "KOSAJ Neon Run Johor Bahru 2026",
-   "city": "Johor Bahru, Johor",
-   "country": "Malaysia",
-   "region": "Malaysia",
-   "distances": [
-    "5K"
-   ],
-   "url": "https://www.asiaruncalendar.com/events/malaysia/kosaj-neon-run-johor-bahru-2026",
-   "status": "confirmed",
-   "category": "road",
-   "found": true,
-   "sources": [
-    "Asia Run Calendar: Malaysia"
-   ]
-  },
-  {
-   "date": "2026-12-12",
-   "name": "Sabah Half Marathon Powered by JomRun®",
-   "city": "Kota Kinabalu, Sabah",
-   "country": "Malaysia",
-   "region": "Malaysia",
-   "distances": [
-    "5K",
-    "10K",
-    "21.1K"
-   ],
-   "url": "https://www.asiaruncalendar.com/events/malaysia/sabah-half-marathon-powered-by-jomrun",
-   "status": "confirmed",
-   "category": "road",
-   "found": true,
-   "sources": [
-    "Asia Run Calendar: Malaysia"
-   ]
-  },
   {
    "date": "2026-12-20",
    "name": "2XU Compression Run Malaysia 2026",

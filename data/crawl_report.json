@@ -1,5 +1,5 @@
 {
- "crawled": "2026-12-12T10:51:14",
+ "crawled": "2026-12-13T08:58:22",
  "sources": [
   {
    "name": "Run Society: Singapore",
@@ -46,7 +46,7 @@
  ],
  "skipped": {
   "outside regions": 0,
-  "past or too far": 27,
-  "already listed": 14
+  "past or too far": 32,
+  "already listed": 13
  }
 }
