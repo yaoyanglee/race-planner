@@ -1,6 +1,6 @@
 // Written by crawl_races.py. Safe to delete; re-run the crawl to rebuild.
 window.FOUND_RACES = {
- "crawled": "2026-12-13T08:58:22",
+ "crawled": "2026-12-14T09:16:13",
  "sources": [
   {
    "name": "Run Society: Singapore",
@@ -47,10 +47,143 @@ window.FOUND_RACES = {
  ],
  "skipped": {
   "outside regions": 0,
-  "past or too far": 32,
-  "already listed": 13
+  "past or too far": 23,
+  "already listed": 12
  },
  "races": [
+  {
+   "date": "2026-12-18",
+   "name": "Nature Run Perangin 1.0 - Sik, Kedah 2026",
+   "city": "Sik, Kedah",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [],
+   "url": "https://www.asiaruncalendar.com/events/malaysia/nature-run-perangin-10-sik-kedah-2026",
+   "status": "confirmed",
+   "category": "trail",
+   "found": true,
+   "sources": [
+    "Asia Run Calendar: Malaysia"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "name": "GBEYOND Christmas Run Kuching 2026",
+   "city": "Kuching, Sarawak",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [
+    "5K"
+   ],
+   "url": "https://www.asiaruncalendar.com/events/malaysia/gbeyond-christmas-run-kuching-2026",
+   "status": "confirmed",
+   "category": "road",
+   "found": true,
+   "sources": [
+    "Asia Run Calendar: Malaysia"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "name": "JUMANJI: OPEN WORLD RUN! Bandar Sunway 2026",
+   "city": "Bandar Sunway, Selangor",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [
+    "5K"
+   ],
+   "url": "https://www.asiaruncalendar.com/events/malaysia/jumanji-open-world-run-bandar-sunway-2026",
+   "status": "confirmed",
+   "category": "fun",
+   "found": true,
+   "sources": [
+    "Asia Run Calendar: Malaysia"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "name": "Muallim Half Marathon 2026",
+   "city": "Tanjong Malim, Perak",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [
+    "5K",
+    "10K",
+    "21.1K"
+   ],
+   "url": "https://www.asiaruncalendar.com/events/malaysia/muallim-half-marathon-2026",
+   "status": "confirmed",
+   "category": "road",
+   "found": true,
+   "sources": [
+    "Asia Run Calendar: Malaysia"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "name": "Shah Alam East Half Marathon 2026",
+   "city": "Shah Alam, Selangor",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [
+    "5K",
+    "10K",
+    "21.1K"
+   ],
+   "url": "https://www.asiaruncalendar.com/events/malaysia/shah-alam-east-half-marathon-2026",
+   "status": "confirmed",
+   "category": "road",
+   "found": true,
+   "sources": [
+    "Asia Run Calendar: Malaysia"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "name": "AEON 42nd Anniversary Run For Smiles Taiping 2026",
+   "city": "AEON Mall Taiping, Perak",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [],
+   "url": "https://www.asiaruncalendar.com/events/malaysia/aeon-42nd-anniversary-run-for-smiles-taiping-2026",
+   "status": "confirmed",
+   "category": "fun",
+   "found": true,
+   "sources": [
+    "Asia Run Calendar: Malaysia"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "name": "TLM Christmas Run George Town Penang 2026",
+   "city": "George Town, Penang",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [],
+   "url": "https://www.asiaruncalendar.com/events/malaysia/tlm-christmas-run-george-town-penang-2026",
+   "status": "confirmed",
+   "category": "fun",
+   "found": true,
+   "sources": [
+    "Asia Run Calendar: Malaysia"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "end": "2026-12-20",
+   "name": "Oh My Deer Fun Run Seremban 2026",
+   "city": "Seremban, Negeri Sembilan",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [],
+   "url": "https://www.asiaruncalendar.com/events/malaysia/oh-my-deer-fun-run-seremban-2026",
+   "status": "confirmed",
+   "category": "fun",
+   "found": true,
+   "sources": [
+    "Asia Run Calendar: Malaysia"
+   ]
+  },
   {
    "date": "2026-12-20",
    "name": "2XU Compression Run Malaysia 2026",
@@ -66,7 +199,8 @@ window.FOUND_RACES = {
    "category": "road",
    "found": true,
    "sources": [
-    "JustRunLah: Malaysia"
+    "JustRunLah: Malaysia",
+    "Asia Run Calendar: Malaysia"
    ]
   },
   {
