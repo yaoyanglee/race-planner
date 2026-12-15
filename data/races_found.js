@@ -1,12 +1,12 @@
 // Written by crawl_races.py. Safe to delete; re-run the crawl to rebuild.
 window.FOUND_RACES = {
- "crawled": "2026-12-14T09:16:13",
+ "crawled": "2026-12-15T15:12:27",
  "sources": [
   {
    "name": "Run Society: Singapore",
    "url": "https://runsociety.com/running-events-in-singapore",
    "pages": 2,
-   "events": 3,
+   "events": 7,
    "error": null
   },
   {
@@ -47,8 +47,8 @@ window.FOUND_RACES = {
  ],
  "skipped": {
   "outside regions": 0,
-  "past or too far": 23,
-  "already listed": 12
+  "past or too far": 22,
+  "already listed": 13
  },
  "races": [
   {
@@ -140,6 +140,23 @@ window.FOUND_RACES = {
   },
   {
    "date": "2026-12-19",
+   "name": "KSRUN Foamtastic Bombastic Run Kota Kinabalu 2026",
+   "city": "Kota Kinabalu, Sabah",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [
+    "5K"
+   ],
+   "url": "https://www.asiaruncalendar.com/events/malaysia/sabah/ksrun-foamtastic-bombastic-run-kota-kinabalu-2026",
+   "status": "confirmed",
+   "category": "fun",
+   "found": true,
+   "sources": [
+    "Asia Run Calendar: Malaysia"
+   ]
+  },
+  {
+   "date": "2026-12-19",
    "name": "AEON 42nd Anniversary Run For Smiles Taiping 2026",
    "city": "AEON Mall Taiping, Perak",
    "country": "Malaysia",
@@ -169,22 +186,6 @@ window.FOUND_RACES = {
    ]
   },
   {
-   "date": "2026-12-19",
-   "end": "2026-12-20",
-   "name": "Oh My Deer Fun Run Seremban 2026",
-   "city": "Seremban, Negeri Sembilan",
-   "country": "Malaysia",
-   "region": "Malaysia",
-   "distances": [],
-   "url": "https://www.asiaruncalendar.com/events/malaysia/oh-my-deer-fun-run-seremban-2026",
-   "status": "confirmed",
-   "category": "fun",
-   "found": true,
-   "sources": [
-    "Asia Run Calendar: Malaysia"
-   ]
-  },
-  {
    "date": "2026-12-20",
    "name": "2XU Compression Run Malaysia 2026",
    "city": "Cyberjaya",
@@ -204,6 +205,55 @@ window.FOUND_RACES = {
    ]
   },
   {
+   "date": "2027-01-03",
+   "name": "Woodlands New Year Run 2027",
+   "city": "Singapore",
+   "country": "Singapore",
+   "region": "Singapore",
+   "distances": [
+    "10K"
+   ],
+   "url": "https://www.runsociety.com/race/woodlands-new-year-run-2027/",
+   "status": "confirmed",
+   "category": "road",
+   "found": true,
+   "sources": [
+    "Run Society: Singapore"
+   ]
+  },
+  {
+   "date": "2027-01-09",
+   "name": "Shack Beats Run Singapore 2027",
+   "city": "Shake Shack",
+   "country": "Singapore",
+   "region": "Singapore",
+   "distances": [
+    "5K"
+   ],
+   "url": "https://www.asiaruncalendar.com/events/singapore/shack-beats-run-singapore-2027",
+   "status": "confirmed",
+   "category": "road",
+   "found": true,
+   "sources": [
+    "Asia Run Calendar: Singapore"
+   ]
+  },
+  {
+   "date": "2027-01-17",
+   "name": "Sengkang North & Sengkang East 2.4 km Challenge Run 2027",
+   "city": "Singapore",
+   "country": "Singapore",
+   "region": "Singapore",
+   "distances": [],
+   "url": "https://www.runsociety.com/race/sengkang-north-sengkang-east-2-4-km-challenge-run-2027/",
+   "status": "confirmed",
+   "category": "road",
+   "found": true,
+   "sources": [
+    "Run Society: Singapore"
+   ]
+  },
+  {
    "date": "2027-01-23",
    "name": "REDLINE Fitness Games Singapore 2027",
    "city": "Singapore EXPO, 1 Expo Drive",
@@ -216,6 +266,24 @@ window.FOUND_RACES = {
    "found": true,
    "sources": [
     "Asia Run Calendar: Singapore"
+   ]
+  },
+  {
+   "date": "2027-02-15",
+   "end": "2027-03-31",
+   "name": "Total Defence Challenge 2027",
+   "city": "Singapore",
+   "country": "Singapore",
+   "region": "Singapore",
+   "distances": [
+    "5K"
+   ],
+   "url": "https://www.runsociety.com/race/total-defence-challenge-2027/",
+   "status": "confirmed",
+   "category": "fun",
+   "found": true,
+   "sources": [
+    "Run Society: Singapore"
    ]
   },
   {
