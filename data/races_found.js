@@ -1,6 +1,6 @@
 // Written by crawl_races.py. Safe to delete; re-run the crawl to rebuild.
 window.FOUND_RACES = {
- "crawled": "2026-12-15T15:12:27",
+ "crawled": "2026-12-16T09:25:01",
  "sources": [
   {
    "name": "Run Society: Singapore",
@@ -51,6 +51,24 @@ window.FOUND_RACES = {
   "already listed": 13
  },
  "races": [
+  {
+   "date": "2026-12-18",
+   "name": "RHB BlueRun Kota Kinabalu 2026",
+   "city": "Kota Kinabalu, Sabah",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [
+    "5K",
+    "10K"
+   ],
+   "url": "https://www.asiaruncalendar.com/events/malaysia/sabah/rhb-bluerun-kota-kinabalu-2026",
+   "status": "confirmed",
+   "category": "road",
+   "found": true,
+   "sources": [
+    "Asia Run Calendar: Malaysia"
+   ]
+  },
   {
    "date": "2026-12-18",
    "name": "Nature Run Perangin 1.0 - Sik, Kedah 2026",
@@ -163,21 +181,6 @@ window.FOUND_RACES = {
    "region": "Malaysia",
    "distances": [],
    "url": "https://www.asiaruncalendar.com/events/malaysia/aeon-42nd-anniversary-run-for-smiles-taiping-2026",
-   "status": "confirmed",
-   "category": "fun",
-   "found": true,
-   "sources": [
-    "Asia Run Calendar: Malaysia"
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "name": "TLM Christmas Run George Town Penang 2026",
-   "city": "George Town, Penang",
-   "country": "Malaysia",
-   "region": "Malaysia",
-   "distances": [],
-   "url": "https://www.asiaruncalendar.com/events/malaysia/tlm-christmas-run-george-town-penang-2026",
    "status": "confirmed",
    "category": "fun",
    "found": true,
