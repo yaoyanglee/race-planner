@@ -1,6 +1,6 @@
 // Written by crawl_races.py. Safe to delete; re-run the crawl to rebuild.
 window.FOUND_RACES = {
- "crawled": "2026-12-19T23:39:59",
+ "crawled": "2026-12-21T00:02:20",
  "sources": [
   {
    "name": "Run Society: Singapore",
@@ -52,141 +52,6 @@ window.FOUND_RACES = {
  },
  "races": [
   {
-   "date": "2026-12-19",
-   "name": "Muallim Half Marathon 2026",
-   "city": "Tanjong Malim, Perak",
-   "country": "Malaysia",
-   "region": "Malaysia",
-   "distances": [
-    "5K",
-    "10K",
-    "21.1K"
-   ],
-   "url": "https://www.asiaruncalendar.com/events/malaysia/muallim-half-marathon-2026",
-   "status": "confirmed",
-   "category": "road",
-   "found": true,
-   "sources": [
-    "Asia Run Calendar: Malaysia"
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "name": "Shah Alam East Half Marathon 2026",
-   "city": "Shah Alam, Selangor",
-   "country": "Malaysia",
-   "region": "Malaysia",
-   "distances": [
-    "5K",
-    "10K",
-    "21.1K"
-   ],
-   "url": "https://www.asiaruncalendar.com/events/malaysia/shah-alam-east-half-marathon-2026",
-   "status": "confirmed",
-   "category": "road",
-   "found": true,
-   "sources": [
-    "Asia Run Calendar: Malaysia"
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "name": "KSRUN Foamtastic Bombastic Run Kota Kinabalu 2026",
-   "city": "Kota Kinabalu, Sabah",
-   "country": "Malaysia",
-   "region": "Malaysia",
-   "distances": [
-    "5K"
-   ],
-   "url": "https://www.asiaruncalendar.com/events/malaysia/sabah/ksrun-foamtastic-bombastic-run-kota-kinabalu-2026",
-   "status": "confirmed",
-   "category": "fun",
-   "found": true,
-   "sources": [
-    "Asia Run Calendar: Malaysia"
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "name": "AEON 42nd Anniversary Run For Smiles Taiping 2026",
-   "city": "AEON Mall Taiping, Perak",
-   "country": "Malaysia",
-   "region": "Malaysia",
-   "distances": [],
-   "url": "https://www.asiaruncalendar.com/events/malaysia/aeon-42nd-anniversary-run-for-smiles-taiping-2026",
-   "status": "confirmed",
-   "category": "fun",
-   "found": true,
-   "sources": [
-    "Asia Run Calendar: Malaysia"
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "name": "TLM Christmas Run George Town Penang 2026",
-   "city": "George Town, Penang",
-   "country": "Malaysia",
-   "region": "Malaysia",
-   "distances": [],
-   "url": "https://www.asiaruncalendar.com/events/malaysia/tlm-christmas-run-george-town-penang-2026",
-   "status": "confirmed",
-   "category": "fun",
-   "found": true,
-   "sources": [
-    "Asia Run Calendar: Malaysia"
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "end": "2026-12-20",
-   "name": "Oh My Deer Fun Run Seremban 2026",
-   "city": "Seremban, Negeri Sembilan",
-   "country": "Malaysia",
-   "region": "Malaysia",
-   "distances": [],
-   "url": "https://www.asiaruncalendar.com/events/malaysia/oh-my-deer-fun-run-seremban-2026",
-   "status": "confirmed",
-   "category": "fun",
-   "found": true,
-   "sources": [
-    "Asia Run Calendar: Malaysia"
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "name": "Big Breakfast Run Kuala Lumpur 2026",
-   "city": "Kuala Lumpur, Federal Territory of Kuala Lumpur",
-   "country": "Malaysia",
-   "region": "Malaysia",
-   "distances": [
-    "5K"
-   ],
-   "url": "https://www.asiaruncalendar.com/events/malaysia/kuala-lumpur/big-breakfast-run-kuala-lumpur-2026",
-   "status": "confirmed",
-   "category": "fun",
-   "found": true,
-   "sources": [
-    "Asia Run Calendar: Malaysia"
-   ]
-  },
-  {
-   "date": "2026-12-19",
-   "name": "Kopi Walk Kuala Lumpur 2026",
-   "city": "Cheras, Kuala Lumpur",
-   "country": "Malaysia",
-   "region": "Malaysia",
-   "distances": [
-    "5K"
-   ],
-   "url": "https://www.asiaruncalendar.com/events/malaysia/kuala-lumpur/kopi-walk-kuala-lumpur-2026",
-   "status": "confirmed",
-   "category": "fun",
-   "found": true,
-   "sources": [
-    "Asia Run Calendar: Malaysia"
-   ]
-  },
-  {
    "date": "2026-12-20",
    "name": "2XU Compression Run Malaysia 2026",
    "city": "Cyberjaya",
@@ -201,7 +66,175 @@ window.FOUND_RACES = {
    "category": "road",
    "found": true,
    "sources": [
-    "JustRunLah: Malaysia",
+    "JustRunLah: Malaysia"
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "end": "2026-12-26",
+   "name": "Pekula Trail Challenge 2026",
+   "city": "Sungai Petani, Kedah",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [
+    "5K",
+    "15K"
+   ],
+   "url": "https://www.asiaruncalendar.com/events/malaysia/pekula-trail-challenge-2026",
+   "status": "confirmed",
+   "category": "trail",
+   "found": true,
+   "sources": [
+    "Asia Run Calendar: Malaysia"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "name": "Runfinity Beat & Run Putrajaya 2026",
+   "city": "Dataran Wawasan, Persiaran Perdana",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [
+    "5K"
+   ],
+   "url": "https://www.asiaruncalendar.com/events/malaysia/runfinity-beat-run-putrajaya-2026",
+   "status": "confirmed",
+   "category": "fun",
+   "found": true,
+   "sources": [
+    "Asia Run Calendar: Malaysia"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "name": "Brisswalk Kampung Ku Sungai Duri Penang 2026",
+   "city": "Seberang Perai Selatan, Penang",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [],
+   "url": "https://www.asiaruncalendar.com/events/malaysia/penang/brisswalk-kampung-ku-sungai-duri-penang-2026",
+   "status": "confirmed",
+   "category": "fun",
+   "found": true,
+   "sources": [
+    "Asia Run Calendar: Malaysia"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "name": "8th Anniversary Run - Bukit Mertajam",
+   "city": "Seberang Perai Tengah, Penang",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [
+    "5K"
+   ],
+   "url": "https://www.asiaruncalendar.com/events/malaysia/8th-anniversary-run-bukit-mertajam",
+   "status": "confirmed",
+   "category": "fun",
+   "found": true,
+   "sources": [
+    "Asia Run Calendar: Malaysia"
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "name": "The Good Vibes Run Kuala Lumpur 2026",
+   "city": "Jalan Raja Laut, Kuala Lumpur",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [
+    "5K"
+   ],
+   "url": "https://www.asiaruncalendar.com/events/malaysia/kuala-lumpur/the-good-vibes-run-kuala-lumpur-2026",
+   "status": "confirmed",
+   "category": "fun",
+   "found": true,
+   "sources": [
+    "Asia Run Calendar: Malaysia"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "name": "Cyber Night Run Cyberjaya 2026",
+   "city": "Cyberjaya, Selangor",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [
+    "21.1K"
+   ],
+   "url": "https://www.asiaruncalendar.com/events/malaysia/cyber-night-run-cyberjaya-2026",
+   "status": "confirmed",
+   "category": "fun",
+   "found": true,
+   "sources": [
+    "Asia Run Calendar: Malaysia"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "name": "Putrajaya New Year Run 2027",
+   "city": "Persiaran Perdana, Putrajaya",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [
+    "5K"
+   ],
+   "url": "https://www.asiaruncalendar.com/events/malaysia/putrajaya-new-year-run-2027",
+   "status": "confirmed",
+   "category": "fun",
+   "found": true,
+   "sources": [
+    "Asia Run Calendar: Malaysia"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "name": "KL New Year Run 2027",
+   "city": "Dataran Merdeka, Kuala Lumpur",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [
+    "5K",
+    "10K"
+   ],
+   "url": "https://www.asiaruncalendar.com/events/malaysia/kl-new-year-run-2027",
+   "status": "confirmed",
+   "category": "road",
+   "found": true,
+   "sources": [
+    "Asia Run Calendar: Malaysia"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "name": "New Year Resolution Charity Run 2027",
+   "city": "Jalan Padungan, Sarawak",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [],
+   "url": "https://www.asiaruncalendar.com/events/malaysia/new-year-resolution-charity-run-2027",
+   "status": "confirmed",
+   "category": "fun",
+   "found": true,
+   "sources": [
+    "Asia Run Calendar: Malaysia"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "name": "Penang City Walk 2027 - Hari Bandaraya",
+   "city": "George Town, Penang",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [
+    "5K"
+   ],
+   "url": "https://www.asiaruncalendar.com/events/malaysia/penang-city-walk-2027-hari-bandaraya",
+   "status": "confirmed",
+   "category": "fun",
+   "found": true,
+   "sources": [
     "Asia Run Calendar: Malaysia"
    ]
   },
