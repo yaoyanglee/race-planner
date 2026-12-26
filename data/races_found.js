@@ -1,6 +1,6 @@
 // Written by crawl_races.py. Safe to delete; re-run the crawl to rebuild.
 window.FOUND_RACES = {
- "crawled": "2026-12-25T00:58:01",
+ "crawled": "2026-12-26T00:45:44",
  "sources": [
   {
    "name": "Run Society: Singapore",
@@ -47,29 +47,10 @@ window.FOUND_RACES = {
  ],
  "skipped": {
   "outside regions": 0,
-  "past or too far": 23,
+  "past or too far": 24,
   "already listed": 13
  },
  "races": [
-  {
-   "date": "2026-12-25",
-   "end": "2026-12-26",
-   "name": "Pekula Trail Challenge 2026",
-   "city": "Sungai Petani, Kedah",
-   "country": "Malaysia",
-   "region": "Malaysia",
-   "distances": [
-    "5K",
-    "15K"
-   ],
-   "url": "https://www.asiaruncalendar.com/events/malaysia/pekula-trail-challenge-2026",
-   "status": "confirmed",
-   "category": "trail",
-   "found": true,
-   "sources": [
-    "Asia Run Calendar: Malaysia"
-   ]
-  },
   {
    "date": "2026-12-26",
    "name": "Runfinity Beat & Run Putrajaya 2026",
