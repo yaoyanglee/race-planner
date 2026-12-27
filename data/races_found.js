@@ -1,6 +1,6 @@
 // Written by crawl_races.py. Safe to delete; re-run the crawl to rebuild.
 window.FOUND_RACES = {
- "crawled": "2026-12-26T00:45:44",
+ "crawled": "2026-12-27T00:14:40",
  "sources": [
   {
    "name": "Run Society: Singapore",
@@ -47,76 +47,10 @@ window.FOUND_RACES = {
  ],
  "skipped": {
   "outside regions": 0,
-  "past or too far": 24,
+  "past or too far": 28,
   "already listed": 13
  },
  "races": [
-  {
-   "date": "2026-12-26",
-   "name": "Runfinity Beat & Run Putrajaya 2026",
-   "city": "Dataran Wawasan, Persiaran Perdana",
-   "country": "Malaysia",
-   "region": "Malaysia",
-   "distances": [
-    "5K"
-   ],
-   "url": "https://www.asiaruncalendar.com/events/malaysia/runfinity-beat-run-putrajaya-2026",
-   "status": "confirmed",
-   "category": "fun",
-   "found": true,
-   "sources": [
-    "Asia Run Calendar: Malaysia"
-   ]
-  },
-  {
-   "date": "2026-12-26",
-   "name": "Brisswalk Kampung Ku Sungai Duri Penang 2026",
-   "city": "Seberang Perai Selatan, Penang",
-   "country": "Malaysia",
-   "region": "Malaysia",
-   "distances": [],
-   "url": "https://www.asiaruncalendar.com/events/malaysia/penang/brisswalk-kampung-ku-sungai-duri-penang-2026",
-   "status": "confirmed",
-   "category": "fun",
-   "found": true,
-   "sources": [
-    "Asia Run Calendar: Malaysia"
-   ]
-  },
-  {
-   "date": "2026-12-26",
-   "name": "8th Anniversary Run - Bukit Mertajam",
-   "city": "Seberang Perai Tengah, Penang",
-   "country": "Malaysia",
-   "region": "Malaysia",
-   "distances": [
-    "5K"
-   ],
-   "url": "https://www.asiaruncalendar.com/events/malaysia/8th-anniversary-run-bukit-mertajam",
-   "status": "confirmed",
-   "category": "fun",
-   "found": true,
-   "sources": [
-    "Asia Run Calendar: Malaysia"
-   ]
-  },
-  {
-   "date": "2026-12-26",
-   "name": "The Good Vibes Run Kuala Lumpur 2026",
-   "city": "Jalan Raja Laut, Kuala Lumpur",
-   "country": "Malaysia",
-   "region": "Malaysia",
-   "distances": [
-    "5K"
-   ],
-   "url": "https://www.asiaruncalendar.com/events/malaysia/kuala-lumpur/the-good-vibes-run-kuala-lumpur-2026",
-   "status": "confirmed",
-   "category": "fun",
-   "found": true,
-   "sources": [
-    "Asia Run Calendar: Malaysia"
-   ]
-  },
   {
    "date": "2026-12-31",
    "name": "Cyber Night Run Cyberjaya 2026",
