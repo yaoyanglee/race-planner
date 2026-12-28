@@ -1,6 +1,6 @@
 // Written by crawl_races.py. Safe to delete; re-run the crawl to rebuild.
 window.FOUND_RACES = {
- "crawled": "2026-12-27T00:14:40",
+ "crawled": "2026-12-28T00:24:54",
  "sources": [
   {
    "name": "Run Society: Singapore",
@@ -47,7 +47,7 @@ window.FOUND_RACES = {
  ],
  "skipped": {
   "outside regions": 0,
-  "past or too far": 28,
+  "past or too far": 25,
   "already listed": 13
  },
  "races": [
@@ -130,6 +130,59 @@ window.FOUND_RACES = {
    "url": "https://www.asiaruncalendar.com/events/malaysia/penang-city-walk-2027-hari-bandaraya",
    "status": "confirmed",
    "category": "fun",
+   "found": true,
+   "sources": [
+    "Asia Run Calendar: Malaysia"
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "name": "Subuh 5KM Run Shah Alam 2027",
+   "city": "Shah Alam, Selangor (finish; start TBA)",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [
+    "5K"
+   ],
+   "url": "https://www.asiaruncalendar.com/events/malaysia/subuh-5km-run-shah-alam-2027",
+   "status": "confirmed",
+   "category": "fun",
+   "found": true,
+   "sources": [
+    "Asia Run Calendar: Malaysia"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "end": "2027-01-02",
+   "name": "New Year @ Tasik Melati Run 2027",
+   "city": "Tasik Melati Recreational Park, Perlis",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [
+    "5K"
+   ],
+   "url": "https://www.asiaruncalendar.com/events/malaysia/new-year-tasik-melati-run-2027",
+   "status": "confirmed",
+   "category": "road",
+   "found": true,
+   "sources": [
+    "Asia Run Calendar: Malaysia"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "name": "Experience Kedah After Dark Run 2027 - Alor Setar",
+   "city": "Alor Setar, Kedah",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [
+    "5K",
+    "10K"
+   ],
+   "url": "https://www.asiaruncalendar.com/events/malaysia/experience-kedah-after-dark-run-2027-alor-setar",
+   "status": "confirmed",
+   "category": "road",
    "found": true,
    "sources": [
     "Asia Run Calendar: Malaysia"
