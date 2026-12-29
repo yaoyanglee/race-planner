@@ -1,6 +1,6 @@
 // Written by crawl_races.py. Safe to delete; re-run the crawl to rebuild.
 window.FOUND_RACES = {
- "crawled": "2026-12-28T00:24:54",
+ "crawled": "2026-12-29T03:20:27",
  "sources": [
   {
    "name": "Run Society: Singapore",
@@ -47,7 +47,7 @@ window.FOUND_RACES = {
  ],
  "skipped": {
   "outside regions": 0,
-  "past or too far": 25,
+  "past or too far": 23,
   "already listed": 13
  },
  "races": [
@@ -183,6 +183,38 @@ window.FOUND_RACES = {
    "url": "https://www.asiaruncalendar.com/events/malaysia/experience-kedah-after-dark-run-2027-alor-setar",
    "status": "confirmed",
    "category": "road",
+   "found": true,
+   "sources": [
+    "Asia Run Calendar: Malaysia"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "name": "Kopi Lari 7KM Morning Run 2027 Volume II - Jitra",
+   "city": "Jitra, Kedah",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [],
+   "url": "https://www.asiaruncalendar.com/events/malaysia/kopi-lari-7km-morning-run-2027-volume-ii-jitra",
+   "status": "confirmed",
+   "category": "road",
+   "found": true,
+   "sources": [
+    "Asia Run Calendar: Malaysia"
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "name": "Rakan Muda Run 2027 - Alor Setar, Kedah",
+   "city": "Kedah, Malaysia (assembly point to be confirmed)",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [
+    "5K"
+   ],
+   "url": "https://www.asiaruncalendar.com/events/malaysia/rakan-muda-run-2027-alor-setar-kedah",
+   "status": "confirmed",
+   "category": "fun",
    "found": true,
    "sources": [
     "Asia Run Calendar: Malaysia"
