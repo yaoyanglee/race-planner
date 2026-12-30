@@ -1,6 +1,6 @@
 // Written by crawl_races.py. Safe to delete; re-run the crawl to rebuild.
 window.FOUND_RACES = {
- "crawled": "2026-12-29T03:20:27",
+ "crawled": "2026-12-30T01:45:24",
  "sources": [
   {
    "name": "Run Society: Singapore",
@@ -48,7 +48,7 @@ window.FOUND_RACES = {
  "skipped": {
   "outside regions": 0,
   "past or too far": 23,
-  "already listed": 13
+  "already listed": 12
  },
  "races": [
   {
@@ -300,6 +300,25 @@ window.FOUND_RACES = {
    "found": true,
    "sources": [
     "Run Society: Singapore"
+   ]
+  },
+  {
+   "date": "2027-02-26",
+   "end": "2027-02-27",
+   "name": "Race For Good Singapore 2027",
+   "city": "Bedok Reservoir Park, Singapore (start point TBA)",
+   "country": "Singapore",
+   "region": "Singapore",
+   "distances": [
+    "5K",
+    "10K"
+   ],
+   "url": "https://www.asiaruncalendar.com/events/singapore/race-for-good-singapore-2027",
+   "status": "confirmed",
+   "category": "fun",
+   "found": true,
+   "sources": [
+    "Asia Run Calendar: Singapore"
    ]
   },
   {
