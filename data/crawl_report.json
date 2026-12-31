@@ -1,5 +1,5 @@
 {
- "crawled": "2026-12-30T01:45:24",
+ "crawled": "2026-12-31T01:26:19",
  "sources": [
   {
    "name": "Run Society: Singapore",
@@ -12,7 +12,7 @@
    "name": "JustRunLah: Malaysia",
    "url": "https://www.justrunlah.com/running-events-calendar-malaysia/",
    "pages": 2,
-   "events": 25,
+   "events": 17,
    "error": null
   },
   {
@@ -46,7 +46,7 @@
  ],
  "skipped": {
   "outside regions": 0,
-  "past or too far": 23,
-  "already listed": 12
+  "past or too far": 1,
+  "already listed": 15
  }
 }

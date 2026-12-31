@@ -1,6 +1,6 @@
 // Written by crawl_races.py. Safe to delete; re-run the crawl to rebuild.
 window.FOUND_RACES = {
- "crawled": "2026-12-30T01:45:24",
+ "crawled": "2026-12-31T01:26:19",
  "sources": [
   {
    "name": "Run Society: Singapore",
@@ -13,7 +13,7 @@ window.FOUND_RACES = {
    "name": "JustRunLah: Malaysia",
    "url": "https://www.justrunlah.com/running-events-calendar-malaysia/",
    "pages": 2,
-   "events": 25,
+   "events": 17,
    "error": null
   },
   {
@@ -47,8 +47,8 @@ window.FOUND_RACES = {
  ],
  "skipped": {
   "outside regions": 0,
-  "past or too far": 23,
-  "already listed": 12
+  "past or too far": 1,
+  "already listed": 15
  },
  "races": [
   {
@@ -255,6 +255,25 @@ window.FOUND_RACES = {
    ]
   },
   {
+   "date": "2027-01-10",
+   "name": "Mamee Monster Run 2026",
+   "city": "Putrajaya",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [
+    "5K",
+    "10K",
+    "21.1K"
+   ],
+   "url": "https://www.justrunlah.com/race/mamee-monster-run-2026/",
+   "status": "confirmed",
+   "category": "road",
+   "found": true,
+   "sources": [
+    "JustRunLah: Malaysia"
+   ]
+  },
+  {
    "date": "2027-01-17",
    "name": "Sengkang North & Sengkang East 2.4 km Challenge Run 2027",
    "city": "Singapore",
@@ -282,6 +301,63 @@ window.FOUND_RACES = {
    "found": true,
    "sources": [
     "Asia Run Calendar: Singapore"
+   ]
+  },
+  {
+   "date": "2027-01-31",
+   "name": "MAIWP RUN 2027",
+   "city": "Putrajaya",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [
+    "5K",
+    "10K",
+    "21.1K"
+   ],
+   "url": "https://www.justrunlah.com/race/maiwp-run-2027/",
+   "status": "confirmed",
+   "category": "road",
+   "found": true,
+   "sources": [
+    "JustRunLah: Malaysia"
+   ]
+  },
+  {
+   "date": "2027-01-31",
+   "name": "Rakan Muda Half Marathon Series – Selangor Edition 2027",
+   "city": "Shah Alam",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [
+    "5K",
+    "10K",
+    "21.1K"
+   ],
+   "url": "https://www.justrunlah.com/race/rakan-muda-half-marathon-series-selangor-edition-2027/",
+   "status": "confirmed",
+   "category": "road",
+   "found": true,
+   "sources": [
+    "JustRunLah: Malaysia"
+   ]
+  },
+  {
+   "date": "2027-01-31",
+   "name": "Subang Jaya Half Marathon 2027",
+   "city": "Subang Jaya",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [
+    "5K",
+    "10K",
+    "21.1K"
+   ],
+   "url": "https://www.justrunlah.com/race/subang-jaya-half-marathon-2027/",
+   "status": "confirmed",
+   "category": "road",
+   "found": true,
+   "sources": [
+    "JustRunLah: Malaysia"
    ]
   },
   {
@@ -331,6 +407,130 @@ window.FOUND_RACES = {
     "5K"
    ],
    "url": "https://www.justrunlah.com/race/blissti-fun-run-2027/",
+   "status": "confirmed",
+   "category": "fun",
+   "found": true,
+   "sources": [
+    "JustRunLah: Malaysia"
+   ]
+  },
+  {
+   "date": "2027-03-28",
+   "name": "Tawau City Half Marathon 2027",
+   "city": "Tawau",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [
+    "5K",
+    "10K",
+    "21.1K"
+   ],
+   "url": "https://www.justrunlah.com/race/tawau-city-half-marathon-2027/",
+   "status": "confirmed",
+   "category": "road",
+   "found": true,
+   "sources": [
+    "JustRunLah: Malaysia"
+   ]
+  },
+  {
+   "date": "2027-04-18",
+   "name": "Kuching Half Marathon Heritage Run 2027",
+   "city": "Kuching",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [
+    "21.1K"
+   ],
+   "url": "https://www.justrunlah.com/race/kuching-half-marathon-heritage-run-2027/",
+   "status": "confirmed",
+   "category": "road",
+   "found": true,
+   "sources": [
+    "JustRunLah: Malaysia"
+   ]
+  },
+  {
+   "date": "2027-05-02",
+   "name": "Kuala Kangsar Half Marathon 2027",
+   "city": "Kuala Kangsar",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [
+    "5K",
+    "10K",
+    "21.1K"
+   ],
+   "url": "https://www.justrunlah.com/race/kuala-kangsar-half-marathon-2027/",
+   "status": "confirmed",
+   "category": "road",
+   "found": true,
+   "sources": [
+    "JustRunLah: Malaysia"
+   ]
+  },
+  {
+   "date": "2027-06-20",
+   "name": "Perak Multisport Festival 2027 (Perak Duathlon)",
+   "city": "Lumut",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [],
+   "url": "https://www.justrunlah.com/race/perak-multisport-festival-2027-perak-duathlon/",
+   "status": "confirmed",
+   "category": "multisport",
+   "found": true,
+   "sources": [
+    "JustRunLah: Malaysia"
+   ]
+  },
+  {
+   "date": "2027-07-11",
+   "name": "Ipoh Half Marathon 2027",
+   "city": "Ipoh",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [
+    "5K",
+    "10K",
+    "21.1K"
+   ],
+   "url": "https://www.justrunlah.com/race/ipoh-half-marathon-2027/",
+   "status": "confirmed",
+   "category": "road",
+   "found": true,
+   "sources": [
+    "JustRunLah: Malaysia"
+   ]
+  },
+  {
+   "date": "2027-07-25",
+   "name": "IRONMAN 70.3 Desaru Coast 2027",
+   "city": "Desaru Coast",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [],
+   "url": "https://www.justrunlah.com/race/ironman-70-3-desaru-coast-2027/",
+   "status": "confirmed",
+   "category": "multisport",
+   "found": true,
+   "sources": [
+    "JustRunLah: Malaysia"
+   ]
+  },
+  {
+   "date": "2027-08-08",
+   "name": "PJ Half Marathon 2027",
+   "city": "Petaling Jaya",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [
+    "5K",
+    "10K",
+    "21.1K",
+    "30K"
+   ],
+   "url": "https://www.justrunlah.com/race/pj-half-marathon-2027/",
    "status": "confirmed",
    "category": "fun",
    "found": true,
