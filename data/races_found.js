@@ -1,12 +1,12 @@
 // Written by crawl_races.py. Safe to delete; re-run the crawl to rebuild.
 window.FOUND_RACES = {
- "crawled": "2026-12-31T01:26:19",
+ "crawled": "2027-01-01T01:45:15",
  "sources": [
   {
    "name": "Run Society: Singapore",
    "url": "https://runsociety.com/running-events-in-singapore",
    "pages": 2,
-   "events": 7,
+   "events": 6,
    "error": null
   },
   {
@@ -47,111 +47,10 @@ window.FOUND_RACES = {
  ],
  "skipped": {
   "outside regions": 0,
-  "past or too far": 1,
+  "past or too far": 0,
   "already listed": 15
  },
  "races": [
-  {
-   "date": "2026-12-31",
-   "name": "Cyber Night Run Cyberjaya 2026",
-   "city": "Cyberjaya, Selangor",
-   "country": "Malaysia",
-   "region": "Malaysia",
-   "distances": [
-    "21.1K"
-   ],
-   "url": "https://www.asiaruncalendar.com/events/malaysia/cyber-night-run-cyberjaya-2026",
-   "status": "confirmed",
-   "category": "fun",
-   "found": true,
-   "sources": [
-    "Asia Run Calendar: Malaysia"
-   ]
-  },
-  {
-   "date": "2026-12-31",
-   "name": "Putrajaya New Year Run 2027",
-   "city": "Persiaran Perdana, Putrajaya",
-   "country": "Malaysia",
-   "region": "Malaysia",
-   "distances": [
-    "5K"
-   ],
-   "url": "https://www.asiaruncalendar.com/events/malaysia/putrajaya-new-year-run-2027",
-   "status": "confirmed",
-   "category": "fun",
-   "found": true,
-   "sources": [
-    "Asia Run Calendar: Malaysia"
-   ]
-  },
-  {
-   "date": "2026-12-31",
-   "name": "KL New Year Run 2027",
-   "city": "Dataran Merdeka, Kuala Lumpur",
-   "country": "Malaysia",
-   "region": "Malaysia",
-   "distances": [
-    "5K",
-    "10K"
-   ],
-   "url": "https://www.asiaruncalendar.com/events/malaysia/kl-new-year-run-2027",
-   "status": "confirmed",
-   "category": "road",
-   "found": true,
-   "sources": [
-    "Asia Run Calendar: Malaysia"
-   ]
-  },
-  {
-   "date": "2026-12-31",
-   "name": "New Year Resolution Charity Run 2027",
-   "city": "Jalan Padungan, Sarawak",
-   "country": "Malaysia",
-   "region": "Malaysia",
-   "distances": [],
-   "url": "https://www.asiaruncalendar.com/events/malaysia/new-year-resolution-charity-run-2027",
-   "status": "confirmed",
-   "category": "fun",
-   "found": true,
-   "sources": [
-    "Asia Run Calendar: Malaysia"
-   ]
-  },
-  {
-   "date": "2026-12-31",
-   "name": "Penang City Walk 2027 - Hari Bandaraya",
-   "city": "George Town, Penang",
-   "country": "Malaysia",
-   "region": "Malaysia",
-   "distances": [
-    "5K"
-   ],
-   "url": "https://www.asiaruncalendar.com/events/malaysia/penang-city-walk-2027-hari-bandaraya",
-   "status": "confirmed",
-   "category": "fun",
-   "found": true,
-   "sources": [
-    "Asia Run Calendar: Malaysia"
-   ]
-  },
-  {
-   "date": "2026-12-31",
-   "name": "Subuh 5KM Run Shah Alam 2027",
-   "city": "Shah Alam, Selangor (finish; start TBA)",
-   "country": "Malaysia",
-   "region": "Malaysia",
-   "distances": [
-    "5K"
-   ],
-   "url": "https://www.asiaruncalendar.com/events/malaysia/subuh-5km-run-shah-alam-2027",
-   "status": "confirmed",
-   "category": "fun",
-   "found": true,
-   "sources": [
-    "Asia Run Calendar: Malaysia"
-   ]
-  },
   {
    "date": "2027-01-01",
    "end": "2027-01-02",
@@ -221,6 +120,114 @@ window.FOUND_RACES = {
    ]
   },
   {
+   "date": "2027-01-01",
+   "end": "2027-01-03",
+   "name": "Bukit Kiara Ultra Challenge 2027",
+   "city": "TTDI, Kuala Lumpur",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [
+    "5K",
+    "25K",
+    "Ultra"
+   ],
+   "url": "https://www.asiaruncalendar.com/events/malaysia/kuala-lumpur/bukit-kiara-ultra-challenge-2027",
+   "status": "confirmed",
+   "category": "ultra",
+   "found": true,
+   "sources": [
+    "Asia Run Calendar: Malaysia"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "name": "Larian Tahun Baru Pasar Robina 2027 - Butterworth",
+   "city": "Butterworth, Penang",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [],
+   "url": "https://www.asiaruncalendar.com/events/malaysia/penang/larian-tahun-baru-pasar-robina-2027-butterworth",
+   "status": "confirmed",
+   "category": "fun",
+   "found": true,
+   "sources": [
+    "Asia Run Calendar: Malaysia"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "name": "New Year Music Run Penang 2027",
+   "city": "Kepala Batas, Penang",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [
+    "5K"
+   ],
+   "url": "https://www.asiaruncalendar.com/events/malaysia/penang/new-year-music-run-penang-2027",
+   "status": "confirmed",
+   "category": "road",
+   "found": true,
+   "sources": [
+    "Asia Run Calendar: Malaysia"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "name": "Golden Paddy Half Marathon 2027",
+   "city": "Sungai Besar, Selangor",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [
+    "5K",
+    "10K",
+    "21.1K"
+   ],
+   "url": "https://www.asiaruncalendar.com/events/malaysia/golden-paddy-half-marathon-2027",
+   "status": "confirmed",
+   "category": "road",
+   "found": true,
+   "sources": [
+    "Asia Run Calendar: Malaysia"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "name": "Melaka World Heritage Half Marathon Hey V Run 7.0 - 2027",
+   "city": "Dataran Klebang Melaka, Melaka",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [
+    "5K",
+    "10K",
+    "21.1K"
+   ],
+   "url": "https://www.asiaruncalendar.com/events/malaysia/melaka-world-heritage-half-marathon-hey-v-run-70-2027",
+   "status": "confirmed",
+   "category": "road",
+   "found": true,
+   "sources": [
+    "Asia Run Calendar: Malaysia"
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "name": "iCare RX Charity Run Taiping 2027",
+   "city": "Taiping, Perak",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [
+    "5K",
+    "10K"
+   ],
+   "url": "https://www.asiaruncalendar.com/events/malaysia/icare-rx-charity-run-taiping-2027",
+   "status": "confirmed",
+   "category": "fun",
+   "found": true,
+   "sources": [
+    "Asia Run Calendar: Malaysia"
+   ]
+  },
+  {
    "date": "2027-01-03",
    "name": "Woodlands New Year Run 2027",
    "city": "Singapore",
@@ -247,6 +254,22 @@ window.FOUND_RACES = {
     "5K"
    ],
    "url": "https://www.asiaruncalendar.com/events/singapore/shack-beats-run-singapore-2027",
+   "status": "confirmed",
+   "category": "road",
+   "found": true,
+   "sources": [
+    "Asia Run Calendar: Singapore"
+   ]
+  },
+  {
+   "date": "2027-01-09",
+   "end": "2027-01-10",
+   "name": "Pulau Ubin Social Run & Brekkie Singapore 2027",
+   "city": "Changi Point Ferry Terminal",
+   "country": "Singapore",
+   "region": "Singapore",
+   "distances": [],
+   "url": "https://www.asiaruncalendar.com/events/singapore/pulau-ubin-social-run-brekkie-singapore-2027",
    "status": "confirmed",
    "category": "road",
    "found": true,
@@ -376,25 +399,6 @@ window.FOUND_RACES = {
    "found": true,
    "sources": [
     "Run Society: Singapore"
-   ]
-  },
-  {
-   "date": "2027-02-26",
-   "end": "2027-02-27",
-   "name": "Race For Good Singapore 2027",
-   "city": "Bedok Reservoir Park, Singapore (start point TBA)",
-   "country": "Singapore",
-   "region": "Singapore",
-   "distances": [
-    "5K",
-    "10K"
-   ],
-   "url": "https://www.asiaruncalendar.com/events/singapore/race-for-good-singapore-2027",
-   "status": "confirmed",
-   "category": "fun",
-   "found": true,
-   "sources": [
-    "Asia Run Calendar: Singapore"
    ]
   },
   {

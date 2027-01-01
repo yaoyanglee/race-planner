@@ -1,11 +1,11 @@
 {
- "crawled": "2026-12-31T01:26:19",
+ "crawled": "2027-01-01T01:45:15",
  "sources": [
   {
    "name": "Run Society: Singapore",
    "url": "https://runsociety.com/running-events-in-singapore",
    "pages": 2,
-   "events": 7,
+   "events": 6,
    "error": null
   },
   {
@@ -46,7 +46,7 @@
  ],
  "skipped": {
   "outside regions": 0,
-  "past or too far": 1,
+  "past or too far": 0,
   "already listed": 15
  }
 }
