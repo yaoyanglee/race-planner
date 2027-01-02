@@ -1,6 +1,6 @@
 // Written by crawl_races.py. Safe to delete; re-run the crawl to rebuild.
 window.FOUND_RACES = {
- "crawled": "2027-01-01T01:45:15",
+ "crawled": "2027-01-02T01:46:54",
  "sources": [
   {
    "name": "Run Society: Singapore",
@@ -13,7 +13,7 @@ window.FOUND_RACES = {
    "name": "JustRunLah: Malaysia",
    "url": "https://www.justrunlah.com/running-events-calendar-malaysia/",
    "pages": 2,
-   "events": 17,
+   "events": 25,
    "error": null
   },
   {
@@ -47,98 +47,10 @@ window.FOUND_RACES = {
  ],
  "skipped": {
   "outside regions": 0,
-  "past or too far": 0,
-  "already listed": 15
+  "past or too far": 5,
+  "already listed": 12
  },
  "races": [
-  {
-   "date": "2027-01-01",
-   "end": "2027-01-02",
-   "name": "New Year @ Tasik Melati Run 2027",
-   "city": "Tasik Melati Recreational Park, Perlis",
-   "country": "Malaysia",
-   "region": "Malaysia",
-   "distances": [
-    "5K"
-   ],
-   "url": "https://www.asiaruncalendar.com/events/malaysia/new-year-tasik-melati-run-2027",
-   "status": "confirmed",
-   "category": "road",
-   "found": true,
-   "sources": [
-    "Asia Run Calendar: Malaysia"
-   ]
-  },
-  {
-   "date": "2027-01-01",
-   "name": "Experience Kedah After Dark Run 2027 - Alor Setar",
-   "city": "Alor Setar, Kedah",
-   "country": "Malaysia",
-   "region": "Malaysia",
-   "distances": [
-    "5K",
-    "10K"
-   ],
-   "url": "https://www.asiaruncalendar.com/events/malaysia/experience-kedah-after-dark-run-2027-alor-setar",
-   "status": "confirmed",
-   "category": "road",
-   "found": true,
-   "sources": [
-    "Asia Run Calendar: Malaysia"
-   ]
-  },
-  {
-   "date": "2027-01-01",
-   "name": "Kopi Lari 7KM Morning Run 2027 Volume II - Jitra",
-   "city": "Jitra, Kedah",
-   "country": "Malaysia",
-   "region": "Malaysia",
-   "distances": [],
-   "url": "https://www.asiaruncalendar.com/events/malaysia/kopi-lari-7km-morning-run-2027-volume-ii-jitra",
-   "status": "confirmed",
-   "category": "road",
-   "found": true,
-   "sources": [
-    "Asia Run Calendar: Malaysia"
-   ]
-  },
-  {
-   "date": "2027-01-01",
-   "name": "Rakan Muda Run 2027 - Alor Setar, Kedah",
-   "city": "Kedah, Malaysia (assembly point to be confirmed)",
-   "country": "Malaysia",
-   "region": "Malaysia",
-   "distances": [
-    "5K"
-   ],
-   "url": "https://www.asiaruncalendar.com/events/malaysia/rakan-muda-run-2027-alor-setar-kedah",
-   "status": "confirmed",
-   "category": "fun",
-   "found": true,
-   "sources": [
-    "Asia Run Calendar: Malaysia"
-   ]
-  },
-  {
-   "date": "2027-01-01",
-   "end": "2027-01-03",
-   "name": "Bukit Kiara Ultra Challenge 2027",
-   "city": "TTDI, Kuala Lumpur",
-   "country": "Malaysia",
-   "region": "Malaysia",
-   "distances": [
-    "5K",
-    "25K",
-    "Ultra"
-   ],
-   "url": "https://www.asiaruncalendar.com/events/malaysia/kuala-lumpur/bukit-kiara-ultra-challenge-2027",
-   "status": "confirmed",
-   "category": "ultra",
-   "found": true,
-   "sources": [
-    "Asia Run Calendar: Malaysia"
-   ]
-  },
   {
    "date": "2027-01-02",
    "name": "Larian Tahun Baru Pasar Robina 2027 - Butterworth",
@@ -246,6 +158,23 @@ window.FOUND_RACES = {
   },
   {
    "date": "2027-01-09",
+   "name": "Melewar Fun Run 3.0",
+   "city": "Kuala Pilah",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [
+    "5K"
+   ],
+   "url": "https://www.justrunlah.com/race/melewar-fun-run-3-0/",
+   "status": "confirmed",
+   "category": "fun",
+   "found": true,
+   "sources": [
+    "JustRunLah: Malaysia"
+   ]
+  },
+  {
+   "date": "2027-01-09",
    "name": "Shack Beats Run Singapore 2027",
    "city": "Shake Shack",
    "country": "Singapore",
@@ -279,6 +208,44 @@ window.FOUND_RACES = {
   },
   {
    "date": "2027-01-10",
+   "name": "Johor Bahru City Half Marathon 2027",
+   "city": "Johor Bahru",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [
+    "5K",
+    "10K",
+    "21.1K"
+   ],
+   "url": "https://www.justrunlah.com/race/johor-bahru-city-half-marathon-2027/",
+   "status": "confirmed",
+   "category": "road",
+   "found": true,
+   "sources": [
+    "JustRunLah: Malaysia"
+   ]
+  },
+  {
+   "date": "2027-01-10",
+   "name": "Kuching Half Marathon 2027 Powered By Ultron",
+   "city": "Kuching",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [
+    "5K",
+    "10K",
+    "21.1K"
+   ],
+   "url": "https://www.justrunlah.com/race/kuching-half-marathon-2027-powered-by-ultron/",
+   "status": "confirmed",
+   "category": "road",
+   "found": true,
+   "sources": [
+    "JustRunLah: Malaysia"
+   ]
+  },
+  {
+   "date": "2027-01-10",
    "name": "Mamee Monster Run 2026",
    "city": "Putrajaya",
    "country": "Malaysia",
@@ -291,6 +258,23 @@ window.FOUND_RACES = {
    "url": "https://www.justrunlah.com/race/mamee-monster-run-2026/",
    "status": "confirmed",
    "category": "road",
+   "found": true,
+   "sources": [
+    "JustRunLah: Malaysia"
+   ]
+  },
+  {
+   "date": "2027-01-10",
+   "name": "NEW YEAR RUN 2027 – SERI MANJUNG",
+   "city": "Seri Manjung",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [
+    "5K"
+   ],
+   "url": "https://www.justrunlah.com/race/new-year-run-2027-seri-manjung/",
+   "status": "confirmed",
+   "category": "fun",
    "found": true,
    "sources": [
     "JustRunLah: Malaysia"
@@ -312,6 +296,58 @@ window.FOUND_RACES = {
    ]
   },
   {
+   "date": "2027-01-17",
+   "name": "Kota Kinabalu Marathon 2027",
+   "city": "Kota Kinabalu",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [
+    "5K",
+    "10K",
+    "21.1K",
+    "42.2K"
+   ],
+   "url": "https://www.justrunlah.com/race/kota-kinabalu-marathon-2027/",
+   "status": "confirmed",
+   "category": "road",
+   "found": true,
+   "sources": [
+    "JustRunLah: Malaysia"
+   ]
+  },
+  {
+   "date": "2027-01-17",
+   "name": "Malaysia-China Friendship Run 2027",
+   "city": "Kuala Lumpur",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [
+    "5K"
+   ],
+   "url": "https://www.justrunlah.com/race/malaysia-china-friendship-run-2027/",
+   "status": "confirmed",
+   "category": "road",
+   "found": true,
+   "sources": [
+    "JustRunLah: Malaysia"
+   ]
+  },
+  {
+   "date": "2027-01-17",
+   "name": "Meow Run Shah Alam 2027",
+   "city": "Shah Alam",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [],
+   "url": "https://www.justrunlah.com/race/meow-run-shah-alam-2027/",
+   "status": "confirmed",
+   "category": "road",
+   "found": true,
+   "sources": [
+    "JustRunLah: Malaysia"
+   ]
+  },
+  {
    "date": "2027-01-23",
    "name": "REDLINE Fitness Games Singapore 2027",
    "city": "Singapore EXPO, 1 Expo Drive",
@@ -327,6 +363,70 @@ window.FOUND_RACES = {
    ]
   },
   {
+   "date": "2027-01-24",
+   "name": "Georgetown Foodie Run 2027",
+   "city": "Georgetown",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [
+    "5K"
+   ],
+   "url": "https://www.justrunlah.com/race/georgetown-foodie-run-2027/",
+   "status": "confirmed",
+   "category": "road",
+   "found": true,
+   "sources": [
+    "JustRunLah: Malaysia"
+   ]
+  },
+  {
+   "date": "2027-01-24",
+   "name": "NEW YEAR RUN 2027 – TAIPING",
+   "city": "Taiping",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [
+    "5K"
+   ],
+   "url": "https://www.justrunlah.com/race/new-year-run-2027-taiping/",
+   "status": "confirmed",
+   "category": "fun",
+   "found": true,
+   "sources": [
+    "JustRunLah: Malaysia"
+   ]
+  },
+  {
+   "date": "2027-01-30",
+   "name": "Beach Blaze",
+   "city": "Pekan",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [],
+   "url": "https://www.justrunlah.com/race/beach-blaze/",
+   "status": "confirmed",
+   "category": "road",
+   "found": true,
+   "sources": [
+    "JustRunLah: Malaysia"
+   ]
+  },
+  {
+   "date": "2027-01-31",
+   "name": "2027 Asia Triathlon Cup Putrajaya",
+   "city": "Putrajaya",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [],
+   "url": "https://www.justrunlah.com/race/2027-asia-triathlon-cup-putrajaya/",
+   "status": "confirmed",
+   "category": "multisport",
+   "found": true,
+   "sources": [
+    "JustRunLah: Malaysia"
+   ]
+  },
+  {
    "date": "2027-01-31",
    "name": "MAIWP RUN 2027",
    "city": "Putrajaya",
@@ -338,6 +438,36 @@ window.FOUND_RACES = {
     "21.1K"
    ],
    "url": "https://www.justrunlah.com/race/maiwp-run-2027/",
+   "status": "confirmed",
+   "category": "road",
+   "found": true,
+   "sources": [
+    "JustRunLah: Malaysia"
+   ]
+  },
+  {
+   "date": "2027-01-31",
+   "name": "NEW YEAR RUN 2027 – BUKIT MERTAJAM",
+   "city": "Bukit Mertajam",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [],
+   "url": "https://www.justrunlah.com/race/new-year-run-2027-bukit-mertajam/",
+   "status": "confirmed",
+   "category": "road",
+   "found": true,
+   "sources": [
+    "JustRunLah: Malaysia"
+   ]
+  },
+  {
+   "date": "2027-01-31",
+   "name": "Nibong Tebal Biri Biri CNY Run 2027",
+   "city": "Nibong Tebal",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [],
+   "url": "https://www.justrunlah.com/race/nibong-tebal-biri-biri-cny-run-2027/",
    "status": "confirmed",
    "category": "road",
    "found": true,
@@ -384,6 +514,23 @@ window.FOUND_RACES = {
    ]
   },
   {
+   "date": "2027-01-31",
+   "name": "Taiping Cat Run 2027",
+   "city": "Taiping",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [
+    "5K"
+   ],
+   "url": "https://www.justrunlah.com/race/taiping-cat-run-2027/",
+   "status": "confirmed",
+   "category": "road",
+   "found": true,
+   "sources": [
+    "JustRunLah: Malaysia"
+   ]
+  },
+  {
    "date": "2027-02-15",
    "end": "2027-03-31",
    "name": "Total Defence Challenge 2027",
@@ -402,6 +549,23 @@ window.FOUND_RACES = {
    ]
   },
   {
+   "date": "2027-02-28",
+   "name": "Shine Charity Run & Bazaar",
+   "city": "Butterworth",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [
+    "5K"
+   ],
+   "url": "https://www.justrunlah.com/race/shine-charity-run-bazaar/",
+   "status": "confirmed",
+   "category": "fun",
+   "found": true,
+   "sources": [
+    "JustRunLah: Malaysia"
+   ]
+  },
+  {
    "date": "2027-03-20",
    "name": "Blissti Fun Run 2027",
    "city": "Shah Alam",
@@ -411,6 +575,42 @@ window.FOUND_RACES = {
     "5K"
    ],
    "url": "https://www.justrunlah.com/race/blissti-fun-run-2027/",
+   "status": "confirmed",
+   "category": "fun",
+   "found": true,
+   "sources": [
+    "JustRunLah: Malaysia"
+   ]
+  },
+  {
+   "date": "2027-03-27",
+   "name": "Langkawi Kilim Ultra Trail 2027",
+   "city": "Langkawi",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [
+    "10K",
+    "30K",
+    "Ultra"
+   ],
+   "url": "https://www.justrunlah.com/race/langkawi-kilim-ultra-trail-2027/",
+   "status": "confirmed",
+   "category": "ultra",
+   "found": true,
+   "sources": [
+    "JustRunLah: Malaysia"
+   ]
+  },
+  {
+   "date": "2027-03-28",
+   "name": "Meow Run & Walk",
+   "city": "Ipoh",
+   "country": "Malaysia",
+   "region": "Malaysia",
+   "distances": [
+    "5K"
+   ],
+   "url": "https://www.justrunlah.com/race/meow-run-walk/",
    "status": "confirmed",
    "category": "fun",
    "found": true,
@@ -432,111 +632,6 @@ window.FOUND_RACES = {
    "url": "https://www.justrunlah.com/race/tawau-city-half-marathon-2027/",
    "status": "confirmed",
    "category": "road",
-   "found": true,
-   "sources": [
-    "JustRunLah: Malaysia"
-   ]
-  },
-  {
-   "date": "2027-04-18",
-   "name": "Kuching Half Marathon Heritage Run 2027",
-   "city": "Kuching",
-   "country": "Malaysia",
-   "region": "Malaysia",
-   "distances": [
-    "21.1K"
-   ],
-   "url": "https://www.justrunlah.com/race/kuching-half-marathon-heritage-run-2027/",
-   "status": "confirmed",
-   "category": "road",
-   "found": true,
-   "sources": [
-    "JustRunLah: Malaysia"
-   ]
-  },
-  {
-   "date": "2027-05-02",
-   "name": "Kuala Kangsar Half Marathon 2027",
-   "city": "Kuala Kangsar",
-   "country": "Malaysia",
-   "region": "Malaysia",
-   "distances": [
-    "5K",
-    "10K",
-    "21.1K"
-   ],
-   "url": "https://www.justrunlah.com/race/kuala-kangsar-half-marathon-2027/",
-   "status": "confirmed",
-   "category": "road",
-   "found": true,
-   "sources": [
-    "JustRunLah: Malaysia"
-   ]
-  },
-  {
-   "date": "2027-06-20",
-   "name": "Perak Multisport Festival 2027 (Perak Duathlon)",
-   "city": "Lumut",
-   "country": "Malaysia",
-   "region": "Malaysia",
-   "distances": [],
-   "url": "https://www.justrunlah.com/race/perak-multisport-festival-2027-perak-duathlon/",
-   "status": "confirmed",
-   "category": "multisport",
-   "found": true,
-   "sources": [
-    "JustRunLah: Malaysia"
-   ]
-  },
-  {
-   "date": "2027-07-11",
-   "name": "Ipoh Half Marathon 2027",
-   "city": "Ipoh",
-   "country": "Malaysia",
-   "region": "Malaysia",
-   "distances": [
-    "5K",
-    "10K",
-    "21.1K"
-   ],
-   "url": "https://www.justrunlah.com/race/ipoh-half-marathon-2027/",
-   "status": "confirmed",
-   "category": "road",
-   "found": true,
-   "sources": [
-    "JustRunLah: Malaysia"
-   ]
-  },
-  {
-   "date": "2027-07-25",
-   "name": "IRONMAN 70.3 Desaru Coast 2027",
-   "city": "Desaru Coast",
-   "country": "Malaysia",
-   "region": "Malaysia",
-   "distances": [],
-   "url": "https://www.justrunlah.com/race/ironman-70-3-desaru-coast-2027/",
-   "status": "confirmed",
-   "category": "multisport",
-   "found": true,
-   "sources": [
-    "JustRunLah: Malaysia"
-   ]
-  },
-  {
-   "date": "2027-08-08",
-   "name": "PJ Half Marathon 2027",
-   "city": "Petaling Jaya",
-   "country": "Malaysia",
-   "region": "Malaysia",
-   "distances": [
-    "5K",
-    "10K",
-    "21.1K",
-    "30K"
-   ],
-   "url": "https://www.justrunlah.com/race/pj-half-marathon-2027/",
-   "status": "confirmed",
-   "category": "fun",
    "found": true,
    "sources": [
     "JustRunLah: Malaysia"
