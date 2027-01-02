@@ -850,6 +850,7 @@
 
   // ----- Planner tab -----
   const planSet = (k, v) => { store.set(k, v); renderPlanner(); };
+  let lastRemoved = null;   // last race taken off the plan, for Undo
   function plannedRaces(year) {
     return SG.concat(OS).filter((r) => stars.has(raceId(r)) && parseDate(r.end || r.date) >= today && (!year || parseDate(r.date).getFullYear() === year))
       .sort((a, b) => a.date.localeCompare(b.date));
@@ -913,15 +914,24 @@
       kpi("Leave used", String(totals.leave), "days", `of ${allowance} days`).slice(0, -6) + bar(totals.leave, allowance) + "</div>",
       kpi("Days travelling", String(totals.away), "days", "flights and race trips"),
     ].join("");
-    $("#planTable").innerHTML = mine.length ? `<thead><tr><th>Race</th><th>Trip</th><th class="num">Travel</th><th class="num">Leave</th><th>Leave hack</th><th class="num">Flight</th><th class="num">Hotel / night</th><th class="num">Entry</th><th class="num">Total</th></tr></thead><tbody>${mine.map((r) => {
+    $("#planTable").innerHTML = mine.length ? `<thead><tr><th>Race</th><th>Trip</th><th class="num">Travel</th><th class="num">Leave</th><th>Leave hack</th><th class="num">Flight</th><th class="num">Hotel / night</th><th class="num">Entry</th><th class="num">Total</th><th></th></tr></thead><tbody>${mine.map((r) => {
       const x = trip(r), id = raceId(r), s = x.stretch;
       const hack = !x.h ? (x.leave ? `${x.leave} day off for race day` : "Weekend race") : s && (s.days > x.daysOff) ? `Take ${s.leave} for ${s.days} days off (${dRange(s.s, s.e)})` : `${x.daysOff} days off for ${x.leave} leave`;
       const inp = (k, v) => x.h || k === "entry" ? `<input class="cost" type="number" min="0" step="10" data-id="${esc(id)}" data-k="${k}" value="${Math.round(v)}">` : "–";
       return `<tr><td class="name">${esc(r.name)}<div class="meta">${r.status === "expected" ? "Date TBC, " : ""}${shortDate(parseDate(r.date))} · ${esc(r.country ? r.city + ", " + r.country : "Singapore")}</div></td>
         <td>${x.h ? `${WD[x.start.getDay()]} ${dRange(x.start, x.end)}<div class="meta">${x.nights} night${x.nights === 1 ? "" : "s"}</div>` : "Race day"}</td>
         <td class="num">${flightTxt(x.t) || "–"}</td><td class="num"><b>${x.leave}</b></td><td class="name meta">${hack}</td>
-        <td class="num">${inp("fare", x.fare)}</td><td class="num">${inp("hotel", x.hotel)}</td><td class="num">${inp("entry", x.entry)}</td><td class="num"><b>${sgd(x.cost)}</b></td></tr>`;
+        <td class="num">${inp("fare", x.fare)}</td><td class="num">${inp("hotel", x.hotel)}</td><td class="num">${inp("entry", x.entry)}</td><td class="num"><b>${sgd(x.cost)}</b></td><td><button class="link-btn plan-rm" data-rm="${esc(id)}" title="Remove ${esc(r.name)} from your plan" aria-label="Remove ${esc(r.name)} from your plan">✕ Remove</button></td></tr>`;
     }).join("")}</tbody>` : `<tbody><tr><td class="empty">Star races in the Singapore or Overseas tabs to plan them here.</td></tr></tbody>`;
+    $("#planUndo").innerHTML = lastRemoved ? `<span>Removed <b>${esc(lastRemoved.name)}</b> from your plan.</span> <button class="theme-btn" id="planUndoBtn">Undo</button>` : "";
+    $("#planUndo").hidden = !lastRemoved;
+    if (lastRemoved) $("#planUndoBtn").addEventListener("click", () => { const id = lastRemoved.id; lastRemoved = null; if (!stars.has(id)) toggleStar(id); renderPlanner(); });
+    $$("#planTable .plan-rm").forEach((b) => b.addEventListener("click", () => {
+      const id = b.dataset.rm;
+      if (stars.has(id)) toggleStar(id);
+      lastRemoved = { id, name: id.slice(id.indexOf("|") + 1) };
+      renderPlanner();
+    }));
     $$("#planTable input.cost").forEach((el) => el.addEventListener("change", () => {
       const o = costOverrides[el.dataset.id] = costOverrides[el.dataset.id] || {};
       o[el.dataset.k] = el.value === "" ? null : Math.max(0, Number(el.value));

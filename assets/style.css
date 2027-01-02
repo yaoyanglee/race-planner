@@ -297,3 +297,7 @@ input.cost:hover, input.cost:focus { border-color: var(--border); background: va
 .picks-h { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: var(--good); margin: 6px 0 2px; }
 .pick-nums { text-align: right; white-space: nowrap; font-size: 12px; }
 .pick-nums .meta { display: block; }
+
+.plan-undo { display: flex; align-items: center; gap: 10px; font-size: 13px; background: var(--accent-soft, rgba(127,127,127,.12)); border-radius: 8px; padding: 6px 10px; margin: 0 0 8px; }
+.plan-undo[hidden] { display: none; }
+.plan-rm { white-space: nowrap; }

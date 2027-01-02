@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Run Dashboard</title>
-  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/style.css?v=2">
   <script src="assets/chart.umd.js"></script>
   <script src="data/garmin_data.js"></script>
   <script src="data/races.js"></script>
@@ -262,6 +262,7 @@
       <div class="card wide">
         <h3>Your planned races</h3>
         <p class="hint">Starred races for the year. Trips arrive 1 day early for short flights, 2 for 5 to 10 hours, 3 for long haul (time to adjust), and fly home after the race. Flight, hotel and entry are estimates in SGD: type over them to use your real prices.</p>
+        <div class="plan-undo" id="planUndo" hidden></div>
         <div class="table-scroll"><table id="planTable"></table></div>
       </div>
       <div class="card">
@@ -281,6 +282,6 @@
 </main>
 
 <div class="drawer" id="drawer" hidden><div class="drawer-panel" role="dialog" aria-modal="true" id="drawerBody"></div></div>
-<script src="assets/app.js"></script>
+<script src="assets/app.js?v=2"></script>
 </body>
 </html>
